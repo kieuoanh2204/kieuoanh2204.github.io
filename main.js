@@ -58,6 +58,42 @@
     }), { rootMargin: '-15% 0px -55% 0px', threshold: 0 });
     document.querySelectorAll('main > section[id]').forEach(section => observer.observe(section));
   }
+  const tocLinks = [...document.querySelectorAll('.contents a[href^="#"]')];
+  const articleSections = tocLinks
+    .map(link => document.querySelector(link.getAttribute('href')))
+    .filter(Boolean);
+  if (tocLinks.length && articleSections.length) {
+    let ticking = false;
+    function updateActiveToc() {
+      ticking = false;
+      const offset = 150;
+      const nearBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40;
+      let currentId = articleSections[0].id;
+      if (nearBottom) {
+        const last = articleSections[articleSections.length - 1];
+        if (last.getBoundingClientRect().top < window.innerHeight) currentId = last.id;
+      } else {
+        for (const section of articleSections) {
+          if (section.getBoundingClientRect().top <= offset) currentId = section.id;
+        }
+      }
+      tocLinks.forEach(link => {
+        const active = link.getAttribute('href') === '#' + currentId;
+        link.classList.toggle('is-active', active);
+        if (active) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
+    }
+    function scheduleTocUpdate() {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(updateActiveToc);
+    }
+    window.addEventListener('scroll', scheduleTocUpdate, { passive: true });
+    window.addEventListener('resize', scheduleTocUpdate, { passive: true });
+    tocLinks.forEach(link => link.addEventListener('click', () => setTimeout(updateActiveToc, 50)));
+    updateActiveToc();
+  }
   const dialog = document.querySelector('#image-dialog');
   let imageTrigger;
   document.querySelectorAll('[data-zoom]').forEach(button => button.addEventListener('click', () => {

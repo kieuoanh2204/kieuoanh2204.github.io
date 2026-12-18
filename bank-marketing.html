@@ -10,8 +10,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=20261218-7">
-<script src="main.js?v=20261218-7" defer></script>
+<link rel="stylesheet" href="style.css?v=20261219-3">
+<script src="main.js?v=20261219-3" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main"><span data-vi="Đến nội dung chính" data-en="Skip to content">Đến nội dung chính</span></a>
@@ -41,23 +41,37 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
         <span data-vi="Tất cả dự án" data-en="All projects">Tất cả dự án</span>
       </a>
-      <p class="eyebrow" data-vi="Dự án 01 · Ngân hàng · Phân tích chiến dịch Marketing" data-en="Project 01 · Banking · Marketing Campaign Analytics">Dự án 01 · Ngân hàng · Phân tích chiến dịch Marketing</p>
-      <h1 data-vi="Phân tích và dự đoán chuyển đổi khách hàng trong chiến dịch Telemarketing ngân hàng" data-en="Bank Telemarketing: Customer Conversion Analysis &amp; Prediction">Phân tích và dự đoán chuyển đổi khách hàng trong chiến dịch Telemarketing ngân hàng</h1>
-      <div class="tags">
-        <span class="tag">Python</span>
-        <span class="tag">Tableau</span>
-        <span class="tag">Scikit-learn</span>
-        <span class="tag">Machine Learning</span>
-      </div>
-      <div class="detail-actions">
-        <a href="https://public.tableau.com/app/profile/oanh.ha3535/viz/BankMarketingCampaign_17973627491050/Story1" target="_blank" rel="noopener noreferrer" class="btn">
-          <span data-vi="Xem Tableau dashboard" data-en="View Tableau dashboard">Xem Tableau dashboard</span>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg>
-        </a>
-        <a href="https://colab.research.google.com/drive/1JvBtlZKumMqbccnyqUAA38-9eIHp_XXJ?authuser=1#scrollTo=jOZFpO8WZ3Ju" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-          <span data-vi="Xem notebook EDA" data-en="View EDA notebook">Xem notebook EDA</span>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg>
-        </a>
+      <div class="detail-hero-grid">
+        <div class="detail-hero-main">
+          <p class="eyebrow" data-vi="Dự án 01 · Ngân hàng · Phân tích chiến dịch Marketing" data-en="Project 01 · Banking · Marketing Campaign Analytics">Dự án 01 · Ngân hàng · Phân tích chiến dịch Marketing</p>
+          <h1 data-vi="Phân tích và dự đoán chuyển đổi khách hàng trong chiến dịch Telemarketing ngân hàng" data-en="Bank Telemarketing: Customer Conversion Analysis &amp; Prediction">Phân tích và dự đoán chuyển đổi khách hàng trong chiến dịch Telemarketing ngân hàng</h1>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Tableau</span>
+            <span class="tag">Scikit-learn</span>
+            <span class="tag">Machine Learning</span>
+          </div>
+          <div class="detail-actions">
+            <a href="https://public.tableau.com/app/profile/oanh.ha3535/viz/BankMarketingCampaign_17973627491050/Story1" target="_blank" rel="noopener noreferrer" class="btn">
+              <span data-vi="Xem Tableau dashboard" data-en="View Tableau dashboard">Xem Tableau dashboard</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg>
+            </a>
+          </div>
+        </div>
+        <aside class="project-meta-card" aria-label="Thông tin dự án" data-label-vi="Thông tin dự án" data-label-en="Project info">
+          <div class="meta-item">
+            <span class="meta-label" data-vi="Loại dự án" data-en="Project Type">Loại dự án</span>
+            <span class="meta-value" data-vi="Nhóm" data-en="Group">Nhóm</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label" data-vi="Vai trò" data-en="Role">Vai trò</span>
+            <span class="meta-value">Data Analyst</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label" data-vi="Thời gian thực hiện" data-en="Timeline">Thời gian thực hiện</span>
+            <span class="meta-value" data-vi="Tháng 5/2026" data-en="May 2026">Tháng 5/2026</span>
+          </div>
+        </aside>
       </div>
     </div>
   </header>
@@ -69,10 +83,6 @@
       <a href="#data"><span data-vi="02. Tổng quan về dữ liệu" data-en="02. Dataset overview">02. Tổng quan về dữ liệu</span></a>
       <a href="#methodology"><span data-vi="03. Phương pháp &amp; Công cụ" data-en="03. Methodology &amp; Tools">03. Phương pháp &amp; Công cụ</span></a>
       <a href="#results"><span data-vi="04. Kết quả đạt được" data-en="04. Results">04. Kết quả đạt được</span></a>
-      <a class="toc-sub" href="#eda"><span data-vi="EDA khám phá dữ liệu" data-en="Exploratory Data Analysis">EDA khám phá dữ liệu</span></a>
-      <a class="toc-sub" href="#dashboard"><span data-vi="Dashboard tương tác" data-en="Interactive dashboard">Dashboard tương tác</span></a>
-      <a class="toc-sub" href="#segmentation"><span data-vi="Phân khúc khách hàng" data-en="Customer segmentation">Phân khúc khách hàng</span></a>
-      <a class="toc-sub" href="#modeling"><span data-vi="Mô hình dự đoán" data-en="Predictive modeling">Mô hình dự đoán</span></a>
     </aside>
 
     <article class="article-content">
@@ -143,7 +153,7 @@
 
         <div class="result-block" id="dashboard">
           <h3 data-vi="Dashboard tương tác" data-en="Interactive dashboard">Dashboard tương tác</h3>
-          <p data-vi="Ba dashboard Tableau theo dõi tổng quan chiến dịch, chân dung khách hàng và hiệu quả Telemarketing, rút ra 5 insight cốt lõi dưới đây:" data-en="Three Tableau dashboards cover campaign overview, customer profiles, and telemarketing performance, highlighting five key insights below:">Ba dashboard Tableau theo dõi tổng quan chiến dịch, chân dung khách hàng và hiệu quả Telemarketing, rút ra 5 insight cốt lõi dưới đây:</p>
+          <p data-vi="Ba dashboard Tableau theo dõi tổng quan chiến dịch, chân dung khách hàng và hiệu quả Telemarketing:" data-en="Three interactive Tableau dashboards tracking campaign overview, customer profiles, and telemarketing performance:">Ba dashboard Tableau theo dõi tổng quan chiến dịch, chân dung khách hàng và hiệu quả Telemarketing:</p>
           <figure class="dashboard-figure">
             <button type="button" class="zoom-image" data-zoom aria-label="Phóng to dashboard" data-label-vi="Phóng to dashboard" data-label-en="Enlarge dashboard">
               <img src="assets/images/bank-dashboard.webp" alt="Dashboard Bank Marketing Campaign — tổng quan chiến dịch, khách hàng và tỷ lệ chuyển đổi" data-alt-vi="Dashboard Bank Marketing Campaign — tổng quan chiến dịch, khách hàng và tỷ lệ chuyển đổi" data-alt-en="Bank Marketing Campaign dashboard — campaign overview, customers and conversion rates" loading="lazy">
@@ -152,13 +162,26 @@
             <figcaption>Bank Marketing Campaign · Tableau Public</figcaption>
           </figure>
           <p><a href="https://public.tableau.com/app/profile/oanh.ha3535/viz/BankMarketingCampaign_17973627491050/Story1" target="_blank" rel="noopener noreferrer" class="btn"><span data-vi="Khám phá dashboard trên Tableau" data-en="Explore on Tableau Public">Khám phá dashboard trên Tableau</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg></a></p>
-          <ol class="insights">
+
+          <div class="derived-panel" id="insights">
+            <div class="derived-head">
+              <span class="derived-title">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.7.6 1 1.3 1 2.3h6c0-1 .3-1.7 1-2.3A7 7 0 0 0 12 2Z"/></svg>
+                <span data-vi="Insight cốt lõi" data-en="Key Insights">Insight cốt lõi</span>
+              </span>
+              <div class="source-pills">
+                <span class="source-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6"/></svg>Python EDA</span>
+                <span class="source-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5m0 15h17M8 16v-5m5 5V7m5 9v-8"/></svg>Tableau Dashboard</span>
+              </div>
+            </div>
+            <ol class="insights">
             <li data-vi="Lịch sử tương tác và thời lượng cuộc gọi có mối liên hệ nổi bật với khả năng chuyển đổi. Khách hàng từng có kết quả chiến dịch thành công đạt tỷ lệ đăng ký khoảng 91,3%." data-en="Interaction history and call duration have a strong relationship with conversion. Customers with a successful previous campaign outcome have a subscription rate of approximately 91.3%.">Lịch sử tương tác và thời lượng cuộc gọi có mối liên hệ nổi bật với khả năng chuyển đổi. Khách hàng từng có kết quả chiến dịch thành công đạt tỷ lệ đăng ký khoảng 91,3%.</li>
             <li data-vi="Hiệu quả chuyển đổi không tăng tuyến tính theo số lần liên hệ. Tỷ lệ đăng ký cao nhất ở mức 1–2 lần gọi, trong khi khoảng thời gian tái tiếp cận 30–90 ngày ghi nhận hiệu quả tốt nhất." data-en="Conversion does not increase linearly with contact frequency. Subscription rates are highest with 1–2 calls, while follow-up intervals of 30–90 days show the best results.">Hiệu quả chuyển đổi không tăng tuyến tính theo số lần liên hệ. Tỷ lệ đăng ký cao nhất ở mức 1–2 lần gọi, trong khi khoảng thời gian tái tiếp cận 30–90 ngày ghi nhận hiệu quả tốt nhất.</li>
             <li data-vi="Nhóm 26–45 tuổi chiếm phần lớn khách hàng được tiếp cận nhưng không phải nhóm có tỷ lệ chuyển đổi cao nhất. Sinh viên, người nghỉ hưu và khách hàng có tài chính ổn định cho thấy tiềm năng chuyển đổi cao hơn." data-en="Customers aged 26–45 make up most of the outreach but do not have the highest conversion rate. Students, retirees and financially stable customers show greater conversion potential.">Nhóm 26–45 tuổi chiếm phần lớn khách hàng được tiếp cận nhưng không phải nhóm có tỷ lệ chuyển đổi cao nhất. Sinh viên, người nghỉ hưu và khách hàng có tài chính ổn định cho thấy tiềm năng chuyển đổi cao hơn.</li>
             <li data-vi="Tháng 5 ghi nhận quy mô tiếp cận lớn nhất nhưng tỷ lệ chuyển đổi tương đối thấp, cho thấy việc mở rộng phạm vi tiếp cận không đồng nghĩa với nâng cao hiệu suất marketing." data-en="May has the largest outreach volume but a relatively low conversion rate, showing that broader reach does not necessarily improve marketing performance.">Tháng 5 ghi nhận quy mô tiếp cận lớn nhất nhưng tỷ lệ chuyển đổi tương đối thấp, cho thấy việc mở rộng phạm vi tiếp cận không đồng nghĩa với nâng cao hiệu suất marketing.</li>
             <li data-vi="Hiệu quả marketing không chỉ phụ thuộc vào quy mô tiếp cận mà còn nằm ở khả năng lựa chọn đúng khách hàng, đúng thời điểm và tối ưu chất lượng tương tác." data-en="Marketing performance depends on choosing the right customers, timing outreach well and improving interaction quality, alongside campaign reach.">Hiệu quả marketing không chỉ phụ thuộc vào quy mô tiếp cận mà còn nằm ở khả năng lựa chọn đúng khách hàng, đúng thời điểm và tối ưu chất lượng tương tác.</li>
           </ol>
+          </div>
         </div>
 
         <div class="result-block" id="segmentation">
@@ -239,22 +262,6 @@
       </a>
     </article>
   </div>
-
-  <section id="contact" class="contact-section">
-    <div class="container contact-layout">
-      <div>
-        <p class="eyebrow" data-vi="Liên hệ" data-en="Contact">Liên hệ</p>
-        <h2 data-vi="Kết nối với tôi" data-en="Let’s connect">Kết nối với tôi</h2>
-        <p data-vi="Cùng trao đổi về dữ liệu, các dự án và cơ hội làm việc." data-en="Let’s talk about data, projects and opportunities to work together.">Cùng trao đổi về dữ liệu, các dự án và cơ hội làm việc.</p>
-      </div>
-      <div class="contact-links">
-        <a href="tel:0962717945"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>0962717945</a>
-        <a href="mailto:kieuoanh220405@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>kieuoanh220405@gmail.com</a>
-        <a href="https://public.tableau.com/app/profile/oanh.ha3535/vizzes" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18M6 6v5M3.5 8.5h5M18 13v5m-2.5-2.5h5M6 16v5m-2.5-2.5h5M18 3v5m-2.5-2.5h5"/></svg>Tableau Public<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg></a>
-        <a href="assets/documents/Ha-Thi-Kieu-Oanh-CV.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg><span data-vi="Tải CV của tôi" data-en="Download my CV">Tải CV của tôi</span></a>
-      </div>
-    </div>
-  </section>
 </main>
 
 <dialog id="image-dialog" aria-label="Ảnh dashboard" data-label-vi="Ảnh dashboard" data-label-en="Dashboard image">
