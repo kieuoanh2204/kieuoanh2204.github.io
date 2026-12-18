@@ -10,8 +10,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=20261219-3">
-<script src="main.js?v=20261219-3" defer></script>
+<link rel="stylesheet" href="style.css?v=20261219-6">
+<script src="main.js?v=20261219-6" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main"><span data-vi="Đến nội dung chính" data-en="Skip to content">Đến nội dung chính</span></a>
@@ -142,27 +142,39 @@
         <div class="method-grid">
           <article class="method">
             <span class="method-index">01</span>
-            <h3 data-vi="Thu thập &amp; Nạp dữ liệu đa nguồn" data-en="Multi-Source Data Ingestion">Thu thập &amp; Nạp dữ liệu đa nguồn</h3>
-            <p data-vi="Tự động đọc và đẩy đồng bộ 12 bảng dữ liệu CSV hàng ngày từ Shopee, TikTok Shop, Nhanh.vn và giao vận lên vùng lưu trữ Stage trên Snowflake." data-en="Automate extraction and ingestion of 12 daily CSV source tables from Shopee, TikTok Shop, Nhanh.vn, and logistics partners into the Snowflake Stage.">Tự động đọc và đẩy đồng bộ 12 bảng dữ liệu CSV hàng ngày từ Shopee, TikTok Shop, Nhanh.vn và giao vận lên vùng lưu trữ Stage trên Snowflake.</p>
-            <p class="tool-line">Python · CSV · Snowflake Stage</p>
+            <h3>Python</h3>
+            <p data-vi="Tự động đọc và nạp dữ liệu CSV từ nhiều nguồn vào vùng lưu trữ Stage trên Snowflake." data-en="Automate extraction and ingestion of multi-source CSV files into the Snowflake Stage.">Tự động đọc và nạp dữ liệu CSV từ nhiều nguồn vào vùng lưu trữ Stage trên Snowflake.</p>
+            <p class="tool-line">Data Ingestion</p>
           </article>
           <article class="method">
             <span class="method-index">02</span>
-            <h3 data-vi="Kiến trúc Kho dữ liệu đa lớp" data-en="Multi-Layer Data Warehousing">Kiến trúc Kho dữ liệu đa lớp</h3>
-            <p data-vi="Thiết kế kho dữ liệu đám mây đa lớp (Stage → Staging → Bronze → WORK → Gold/DW) và mô hình hóa theo Fact Constellation (Galaxy Schema)." data-en="Design a multi-layer cloud data architecture (Stage → Staging → Bronze → WORK → Gold/DW) modeled as a Fact Constellation (Galaxy Schema).">Thiết kế kho dữ liệu đám mây đa lớp (Stage → Staging → Bronze → WORK → Gold/DW) và mô hình hóa theo Fact Constellation (Galaxy Schema).</p>
-            <p class="tool-line">Snowflake · Galaxy Schema · Data Modeling</p>
+            <h3>SQL</h3>
+            <p data-vi="Viết truy vấn biến đổi, chuẩn hóa cấu trúc dữ liệu, kiểm tra tính toàn vẹn và đối soát chất lượng dữ liệu." data-en="Perform transformations, schema standardization, data integrity checks, and validation.">Viết truy vấn biến đổi, chuẩn hóa cấu trúc dữ liệu, kiểm tra tính toàn vẹn và đối soát chất lượng dữ liệu.</p>
+            <p class="tool-line">Data Transformation &amp; Validation</p>
           </article>
           <article class="method">
             <span class="method-index">03</span>
-            <h3 data-vi="Biến đổi ELT &amp; Xử lý tăng trưởng" data-en="ELT Transformation &amp; Incremental Load">Biến đổi ELT &amp; Xử lý tăng trưởng</h3>
-            <p data-vi="Thiết kế Orchestration Pipeline làm sạch, chuẩn hóa, khử trùng lặp và đối soát chất lượng dữ liệu, kết hợp Streams (CDC) để chỉ xử lý phần dữ liệu phát sinh hoặc thay đổi." data-en="Build Orchestration Pipelines for cleansing, schema standardization, deduplication, and validation, paired with Snowflake Streams (CDC) for incremental processing.">Thiết kế Orchestration Pipeline làm sạch, chuẩn hóa, khử trùng lặp và đối soát chất lượng dữ liệu, kết hợp Streams (CDC) để chỉ xử lý phần dữ liệu phát sinh hoặc thay đổi.</p>
-            <p class="tool-line">Matillion · SQL · Snowflake Streams (CDC)</p>
+            <h3>Snowflake</h3>
+            <p data-vi="Lưu trữ tập trung và vận hành kiến trúc kho dữ liệu đa lớp kết hợp Streams bắt sự kiện thay đổi (CDC)." data-en="Centralized cloud storage and multi-layer data warehouse architecture powered by Snowflake Streams (CDC).">Lưu trữ tập trung và vận hành kiến trúc kho dữ liệu đa lớp kết hợp Streams bắt sự kiện thay đổi (CDC).</p>
+            <p class="tool-line">Cloud Data Platform &amp; Data Warehouse</p>
           </article>
           <article class="method">
             <span class="method-index">04</span>
-            <h3 data-vi="Tự động hóa Workflow &amp; Trực quan hóa BI" data-en="Workflow Automation &amp; BI Visualization">Tự động hóa Workflow &amp; Trực quan hóa BI</h3>
-            <p data-vi="Điều phối toàn bộ pipeline theo lịch định kỳ qua API kèm cảnh báo Gmail, đồng thời kết nối Gold/DW xây dựng dashboard quản trị đa kênh." data-en="Schedule end-to-end pipeline execution via API with Gmail status alerts, and connect Gold/DW to interactive management dashboards.">Điều phối toàn bộ pipeline theo lịch định kỳ qua API kèm cảnh báo Gmail, đồng thời kết nối Gold/DW xây dựng dashboard quản trị đa kênh.</p>
-            <p class="tool-line">n8n · REST API · Tableau</p>
+            <h3>Matillion</h3>
+            <p data-vi="Thiết kế Orchestration Pipeline và Transformation Jobs thực hiện làm sạch, loại bỏ trùng lặp và nạp tăng trưởng." data-en="Build Orchestration Pipelines and Transformation Jobs for cleansing, deduplication, and incremental loading.">Thiết kế Orchestration Pipeline và Transformation Jobs thực hiện làm sạch, loại bỏ trùng lặp và nạp tăng trưởng.</p>
+            <p class="tool-line">ELT &amp; Data Transformation</p>
+          </article>
+          <article class="method">
+            <span class="method-index">05</span>
+            <h3>n8n</h3>
+            <p data-vi="Điều phối toàn bộ workflow theo lịch định kỳ qua API, kiểm tra trạng thái job và gửi cảnh báo qua Gmail." data-en="Schedule end-to-end workflows via API, monitor job execution status, and send Gmail alerts.">Điều phối toàn bộ workflow theo lịch định kỳ qua API, kiểm tra trạng thái job và gửi cảnh báo qua Gmail.</p>
+            <p class="tool-line">Workflow Automation &amp; Monitoring</p>
+          </article>
+          <article class="method">
+            <span class="method-index">06</span>
+            <h3>Tableau</h3>
+            <p data-vi="Kết nối Gold / DW xây dựng dashboard quản trị theo dõi hiệu suất bán hàng đa kênh và chi phí khuyến mãi." data-en="Connect to the Gold / DW layer to build management dashboards tracking multichannel sales performance and promotion costs.">Kết nối Gold / DW xây dựng dashboard quản trị theo dõi hiệu suất bán hàng đa kênh và chi phí khuyến mãi.</p>
+            <p class="tool-line">Business Intelligence &amp; Visualization</p>
           </article>
         </div>
       </section>
@@ -324,10 +336,10 @@
         </div>
       </section>
 
-      <a class="project-next" data-local href="bank-marketing.html">
+      <a class="project-next" data-local href="delivery-warehouse.html">
         <div>
           <p data-vi="Khám phá dự án tiếp theo" data-en="Explore the next project">Khám phá dự án tiếp theo</p>
-          <strong data-vi="Phân tích và dự đoán chuyển đổi khách hàng trong chiến dịch Telemarketing ngân hàng" data-en="Bank Telemarketing: Customer Conversion Analysis &amp; Prediction">Phân tích và dự đoán chuyển đổi khách hàng trong chiến dịch Telemarketing ngân hàng</strong>
+          <strong data-vi="Xây dựng Data Warehouse &amp; Phân tích hiệu suất giao hàng" data-en="Building a Data Warehouse for Delivery Performance Analytics">Xây dựng Data Warehouse &amp; Phân tích hiệu suất giao hàng</strong>
         </div>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
       </a>

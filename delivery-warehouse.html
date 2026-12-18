@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-vi="Xây dựng Data Warehouse &amp; Phân tích hiệu suất giao hàng | Hà Thị Kiều Oanh" data-en="Building a Data Warehouse for Delivery Performance Analytics | Hà Thị Kiều Oanh">Xây dựng Data Warehouse &amp; Phân tích hiệu suất giao hàng | Hà Thị Kiều Oanh</title>
+<meta name="description" content="Xây dựng hệ thống Data Warehouse bằng Pentaho PDI và Snowflake theo mô hình Snowflake Schema, phân tích đa chiều OLAP và trực quan hóa hiệu suất giao nhận bằng Power BI." data-vi="Xây dựng hệ thống Data Warehouse bằng Pentaho PDI và Snowflake theo mô hình Snowflake Schema, phân tích đa chiều OLAP và trực quan hóa hiệu suất giao nhận bằng Power BI." data-en="Build a cloud Data Warehouse using Pentaho PDI and Snowflake (Snowflake Schema), perform multidimensional OLAP analysis, and visualize delivery performance on Power BI.">
+<meta name="theme-color" content="#162e49">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&amp;display=swap">
+<link rel="stylesheet" href="style.css?v=20261219-6">
+<script src="main.js?v=20261219-6" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main"><span data-vi="Đến nội dung chính" data-en="Skip to content">Đến nội dung chính</span></a>
+<div id="top"></div>
+<nav class="site-nav" aria-label="Điều hướng chính" data-label-vi="Điều hướng chính" data-label-en="Main navigation">
+  <div class="container nav-inner">
+    <ul class="navigation-links" id="navigation-links">
+      <li><a data-local href="index.html#about"><span data-vi="Giới thiệu" data-en="About">Giới thiệu</span></a></li>
+      <li><a data-local href="index.html#projects"><span data-vi="Dự án" data-en="Projects">Dự án</span></a></li>
+      <li><a data-local href="index.html#skills"><span data-vi="Kỹ năng" data-en="Skills">Kỹ năng</span></a></li>
+      <li><a data-local href="index.html#contact"><span data-vi="Liên hệ" data-en="Contact">Liên hệ</span></a></li>
+    </ul>
+    <div class="language-switch" role="group" aria-label="Ngôn ngữ / Language">
+      <button type="button" data-language="vi" aria-pressed="true" aria-label="Tiếng Việt">VI</button>
+      <button type="button" data-language="en" aria-pressed="false" aria-label="English">EN</button>
+    </div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation-links" aria-label="Mở menu" data-label-vi="Mở menu" data-label-en="Open menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+</nav>
+
+<main id="main">
+  <header class="detail-header">
+    <div class="container">
+      <a class="back-link" data-local href="index.html#projects">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
+        <span data-vi="Tất cả dự án" data-en="All projects">Tất cả dự án</span>
+      </a>
+      <div class="detail-hero-grid">
+        <div class="detail-hero-main">
+          <p class="eyebrow" data-vi="Dự án 04 · Giao nhận &amp; Chuỗi cung ứng · Data Warehouse &amp; BI" data-en="Project 04 · Logistics &amp; Supply Chain · Data Warehouse &amp; BI">Dự án 04 · Giao nhận &amp; Chuỗi cung ứng · Data Warehouse &amp; BI</p>
+          <h1 data-vi="Xây dựng Data Warehouse &amp; Phân tích hiệu suất giao hàng" data-en="Building a Data Warehouse for Delivery Performance Analytics">Xây dựng Data Warehouse &amp; Phân tích hiệu suất giao hàng</h1>
+          <div class="tags">
+            <span class="tag">Pentaho PDI</span>
+            <span class="tag">Snowflake</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Power BI</span>
+          </div>
+          <div class="detail-actions">
+            <a href="#dashboard" class="btn">
+              <span data-vi="Xem Dashboard" data-en="View Dashboard">Xem Dashboard</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m-6-6 6 6 6-6"/></svg>
+            </a>
+          </div>
+        </div>
+        <aside class="project-meta-card" aria-label="Thông tin dự án" data-label-vi="Thông tin dự án" data-label-en="Project info">
+          <div class="meta-item">
+            <span class="meta-label" data-vi="Loại dự án" data-en="Project Type">Loại dự án</span>
+            <span class="meta-value" data-vi="Nhóm" data-en="Group">Nhóm</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label" data-vi="Vai trò" data-en="Role">Vai trò</span>
+            <span class="meta-value">Data Engineer &amp; BI Analyst</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label" data-vi="Thời gian thực hiện" data-en="Timeline">Thời gian thực hiện</span>
+            <span class="meta-value" data-vi="Tháng 5/2025" data-en="May 2025">Tháng 5/2025</span>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <div class="container detail-layout">
+    <aside class="contents" aria-label="Mục lục" data-label-vi="Mục lục" data-label-en="On this page">
+      <p data-vi="Trong dự án này" data-en="On this page">Trong dự án này</p>
+      <a href="#problem"><span data-vi="01. Bối cảnh vấn đề" data-en="01. Problem statement">01. Bối cảnh vấn đề</span></a>
+      <a href="#data"><span data-vi="02. Tổng quan về dữ liệu" data-en="02. Data overview">02. Tổng quan về dữ liệu</span></a>
+      <a href="#methodology"><span data-vi="03. Phương pháp &amp; Công cụ" data-en="03. Methodology &amp; Tools">03. Phương pháp &amp; Công cụ</span></a>
+      <a href="#architecture-design"><span data-vi="04. Kiến trúc &amp; Thiết kế" data-en="04. Architecture &amp; Design">04. Kiến trúc &amp; Thiết kế</span></a>
+      <a href="#results"><span data-vi="05. Kết quả đạt được" data-en="05. Results">05. Kết quả đạt được</span></a>
+    </aside>
+
+    <article class="article-content">
+      <section class="article-section" id="problem">
+        <span class="section-kicker" data-vi="Phần 01" data-en="Section 01">Phần 01</span>
+        <h2 data-vi="Bối cảnh vấn đề" data-en="Problem Statement">Bối cảnh vấn đề</h2>
+        <p data-vi="Hoạt động giao nhận phát sinh khối lượng lớn dữ liệu liên quan đến đơn hàng, tài xế, cửa hàng, trung tâm phân phối và thanh toán. Việc thiếu một hệ thống dữ liệu tập trung gây khó khăn trong theo dõi hiệu suất giao hàng, kiểm soát chi phí và phân bổ nguồn lực." data-en="Delivery center operations generate large volumes of data across orders, drivers, stores, distribution hubs, and payments. The lack of a centralized data platform made it difficult to monitor delivery performance, control costs, and allocate resources effectively.">Hoạt động giao nhận phát sinh khối lượng lớn dữ liệu liên quan đến đơn hàng, tài xế, cửa hàng, trung tâm phân phối và thanh toán. Việc thiếu một hệ thống dữ liệu tập trung gây khó khăn trong theo dõi hiệu suất giao hàng, kiểm soát chi phí và phân bổ nguồn lực.</p>
+        <blockquote class="problem-callout" data-vi="Dự án hướng đến xây dựng và phát triển một hệ thống kho dữ liệu tập trung, hỗ trợ lưu trữ, tích hợp và phân tích dữ liệu giao hàng để phục vụ việc ra quyết định, tối ưu hóa vận hành và nâng cao hiệu quả hoạt động giao hàng." data-en="Build and deploy a centralized data warehouse to store, integrate, and analyze delivery data—supporting data-driven decision-making, operational optimization, and improved delivery performance.">Dự án hướng đến xây dựng và phát triển một hệ thống kho dữ liệu tập trung, hỗ trợ lưu trữ, tích hợp và phân tích dữ liệu giao hàng để phục vụ việc ra quyết định, tối ưu hóa vận hành và nâng cao hiệu quả hoạt động giao hàng.</blockquote>
+      </section>
+
+      <section class="article-section" id="data">
+        <span class="section-kicker" data-vi="Phần 02" data-en="Section 02">Phần 02</span>
+        <h2 data-vi="Tổng quan dữ liệu" data-en="Data Overview">Tổng quan dữ liệu</h2>
+        <p data-vi="Bộ dữ liệu phản ánh hoạt động giao nhận tại các trung tâm phân phối ở Brazil, bao gồm 7 bảng dữ liệu có mối liên hệ về đơn hàng, vận chuyển, tài xế, cửa hàng, trung tâm phân phối, kênh bán hàng và thanh toán." data-en="The dataset reflects delivery operations across distribution hubs in Brazil, comprising 7 interrelated tables covering orders, deliveries, drivers, stores, hubs, sales channels, and payments.">Bộ dữ liệu phản ánh hoạt động giao nhận tại các trung tâm phân phối ở Brazil, bao gồm 7 bảng dữ liệu có mối liên hệ về đơn hàng, vận chuyển, tài xế, cửa hàng, trung tâm phân phối, kênh bán hàng và thanh toán.</p>
+        <div class="data-metrics-7">
+          <div class="layer-card">
+            <span class="layer-step">ORDERS</span>
+            <strong data-vi="369.000" data-en="369,000">369.000</strong>
+            <span data-vi="Đơn hàng" data-en="Orders">Đơn hàng</span>
+          </div>
+          <div class="layer-card">
+            <span class="layer-step">DELIVERIES</span>
+            <strong data-vi="378.843" data-en="378,843">378.843</strong>
+            <span data-vi="Bản ghi vận chuyển" data-en="Delivery records">Bản ghi vận chuyển</span>
+          </div>
+          <div class="layer-card">
+            <span class="layer-step">PAYMENTS</span>
+            <strong data-vi="400.835" data-en="400,835">400.835</strong>
+            <span data-vi="Thông tin thanh toán" data-en="Payment records">Thông tin thanh toán</span>
+          </div>
+          <div class="layer-card">
+            <span class="layer-step">DRIVERS</span>
+            <strong data-vi="4.824" data-en="4,824">4.824</strong>
+            <span data-vi="Tài xế" data-en="Drivers">Tài xế</span>
+          </div>
+          <div class="layer-card">
+            <span class="layer-step">STORES</span>
+            <strong>951</strong>
+            <span data-vi="Cửa hàng" data-en="Stores">Cửa hàng</span>
+          </div>
+          <div class="layer-card">
+            <span class="layer-step">HUBS</span>
+            <strong>32</strong>
+            <span data-vi="Trung tâm phân phối" data-en="Distribution hubs">Trung tâm phân phối</span>
+          </div>
+          <div class="layer-card">
+            <span class="layer-step">CHANNELS</span>
+            <strong>40</strong>
+            <span data-vi="Kênh bán hàng" data-en="Sales channels">Kênh bán hàng</span>
+          </div>
+        </div>
+        <p class="source-line" data-vi="Nguồn: Kaggle · Delivery Center Food &amp; Goods Orders in Brazil (7 bảng CSV)" data-en="Source: Kaggle · Delivery Center Food &amp; Goods Orders in Brazil (7 CSV tables)">Nguồn: Kaggle · Delivery Center Food &amp; Goods Orders in Brazil (7 bảng CSV)</p>
+      </section>
+
+      <section class="article-section" id="methodology">
+        <span class="section-kicker" data-vi="Phần 03" data-en="Section 03">Phần 03</span>
+        <h2 data-vi="Phương pháp &amp; Công cụ" data-en="Methodology &amp; Tools">Phương pháp &amp; Công cụ</h2>
+        <div class="method-grid">
+          <article class="method">
+            <span class="method-index">01</span>
+            <h3>Pentaho Data Integration (PDI)</h3>
+            <p data-vi="Xây dựng ETL Pipeline tích hợp dữ liệu từ 7 bảng nguồn thông qua các kỹ thuật làm sạch, chuẩn hóa, Data Lookup và tính toán các chỉ số nghiệp vụ. Sử dụng Pentaho Job để điều phối các Transformation, lập lịch thực thi tự động hằng ngày và gửi thông báo qua email." data-en="Build an ETL pipeline integrating 7 source tables via data cleansing, standardization, Data Lookup, and business metric calculations. Use Pentaho Jobs to orchestrate Transformations, schedule daily automated execution, and send email notifications.">Xây dựng ETL Pipeline tích hợp dữ liệu từ 7 bảng nguồn thông qua các kỹ thuật làm sạch, chuẩn hóa, Data Lookup và tính toán các chỉ số nghiệp vụ. Sử dụng Pentaho Job để điều phối các Transformation, lập lịch thực thi tự động hằng ngày và gửi thông báo qua email.</p>
+            <p class="tool-line">ETL Pipeline · Job Scheduling</p>
+          </article>
+          <article class="method">
+            <span class="method-index">02</span>
+            <h3>Snowflake</h3>
+            <p data-vi="Thiết kế và triển khai Data Warehouse theo mô hình Snowflake Schema gồm 1 bảng Fact và 6 bảng Dimension. Sử dụng SQL thực hiện phân tích đa chiều theo phương pháp ROLAP, áp dụng các kỹ thuật Roll-up, Drill-down, Slice, Dice và Pivot để giải quyết 12 bài toán nghiệp vụ." data-en="Design and deploy a Cloud Data Warehouse using a Snowflake Schema (1 Fact and 6 Dimension tables). Run multidimensional ROLAP SQL queries with Roll-up, Drill-down, Slice, Dice, and Pivot to solve 12 business analytical problems.">Thiết kế và triển khai Data Warehouse theo mô hình Snowflake Schema gồm 1 bảng Fact và 6 bảng Dimension. Sử dụng SQL thực hiện phân tích đa chiều theo phương pháp ROLAP, áp dụng các kỹ thuật Roll-up, Drill-down, Slice, Dice và Pivot để giải quyết 12 bài toán nghiệp vụ.</p>
+            <p class="tool-line">Cloud Data Warehouse · Snowflake Schema · SQL · ROLAP</p>
+          </article>
+          <article class="method is-wide">
+            <span class="method-index">03</span>
+            <h3>Power BI</h3>
+            <p data-vi="Xây dựng dashboard trực quan hóa các KPI vận hành, áp dụng phân tích xu hướng, phân tích so sánh và phân tích hiệu suất theo khu vực, thời gian, loại tài xế và phương tiện vận chuyển nhằm nhận diện điểm nghẽn và hỗ trợ ra quyết định." data-en="Build an interactive dashboard visualizing operational KPIs, applying trend, comparative, and performance analysis across regions, time, driver types, and vehicle modals to pinpoint bottlenecks and support decision-making.">Xây dựng dashboard trực quan hóa các KPI vận hành, áp dụng phân tích xu hướng, phân tích so sánh và phân tích hiệu suất theo khu vực, thời gian, loại tài xế và phương tiện vận chuyển nhằm nhận diện điểm nghẽn và hỗ trợ ra quyết định.</p>
+            <p class="tool-line">Data Visualization · KPI Monitoring</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="article-section" id="architecture-design">
+        <span class="section-kicker" data-vi="Phần 04" data-en="Section 04">Phần 04</span>
+        <h2 data-vi="Kiến trúc &amp; Thiết kế hệ thống" data-en="Architecture &amp; System Design">Kiến trúc &amp; Thiết kế hệ thống</h2>
+
+        <div class="result-block is-first" id="architecture">
+          <h3 data-vi="Kiến trúc hệ thống" data-en="System Architecture">Kiến trúc hệ thống</h3>
+          <p data-vi="Hệ thống được xây dựng theo kiến trúc ETL truyền thống, kết hợp Cloud Data Warehouse và Business Intelligence." data-en="The system follows a traditional ETL architecture integrated with Cloud Data Warehousing and Business Intelligence.">Hệ thống được xây dựng theo kiến trúc ETL truyền thống, kết hợp Cloud Data Warehouse và Business Intelligence.</p>
+          <figure class="dashboard-figure">
+            <button type="button" class="zoom-image is-light" data-zoom aria-label="Phóng to kiến trúc hệ thống" data-label-vi="Phóng to kiến trúc hệ thống" data-label-en="Enlarge system architecture diagram">
+              <img src="assets/images/Kientruc_Hieusuatgiaohang.png" alt="Kiến trúc hệ thống: CSV -> Pentaho PDI -> Snowflake -> Power BI" data-alt-vi="Kiến trúc hệ thống: CSV -> Pentaho PDI -> Snowflake -> Power BI" data-alt-en="System architecture: CSV -> Pentaho PDI -> Snowflake -> Power BI" loading="lazy">
+              <span class="zoom-label"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M10 7v6m-3-3h6"/></svg><span data-vi="Phóng to" data-en="Enlarge">Phóng to</span></span>
+            </button>
+            <figcaption data-vi="Kiến trúc hệ thống: Nguồn CSV → Pentaho PDI (ETL) → Snowflake (DW) → Power BI" data-en="System architecture: Source CSV → Pentaho PDI (ETL) → Snowflake (DW) → Power BI">Kiến trúc hệ thống: Nguồn CSV → Pentaho PDI (ETL) → Snowflake (DW) → Power BI</figcaption>
+          </figure>
+        </div>
+
+        <div class="result-block" id="schema">
+          <h3 data-vi="Mô hình hóa dữ liệu (Snowflake Schema)" data-en="Data Modeling (Snowflake Schema)">Mô hình hóa dữ liệu (Snowflake Schema)</h3>
+          <p data-vi="Data Warehouse được thiết kế theo mô hình hình bông tuyết (Snowflake Schema), với bảng Fact_Orders đóng vai trò trung tâm và 6 bảng Dimension cung cấp các chiều phân tích về cửa hàng, trung tâm phân phối, tài xế, vận chuyển, kênh bán hàng và thanh toán." data-en="The Data Warehouse follows a Snowflake Schema centered on Fact_Orders, with 6 Dimension tables providing analytical dimensions for stores, distribution hubs, drivers, deliveries, sales channels, and payments.">Data Warehouse được thiết kế theo mô hình hình bông tuyết (Snowflake Schema), với bảng Fact_Orders đóng vai trò trung tâm và 6 bảng Dimension cung cấp các chiều phân tích về cửa hàng, trung tâm phân phối, tài xế, vận chuyển, kênh bán hàng và thanh toán.</p>
+          <figure class="dashboard-figure">
+            <button type="button" class="zoom-image is-light" data-zoom aria-label="Phóng to lược đồ ERD Snowflake Schema" data-label-vi="Phóng to lược đồ ERD Snowflake Schema" data-label-en="Enlarge Snowflake Schema ERD diagram">
+              <img src="assets/images/ERD_Hieusuatgiaohang.png" alt="Lược đồ ERD Snowflake Schema với bảng Fact_Orders và 6 bảng Dimension" data-alt-vi="Lược đồ ERD Snowflake Schema với bảng Fact_Orders và 6 bảng Dimension" data-alt-en="Snowflake Schema ERD with Fact_Orders and 6 Dimension tables" loading="lazy">
+              <span class="zoom-label"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M10 7v6m-3-3h6"/></svg><span data-vi="Phóng to" data-en="Enlarge">Phóng to</span></span>
+            </button>
+            <figcaption data-vi="Lược đồ ERD Snowflake Schema: Fact_Orders kết nối 6 bảng Dimension trên Snowflake" data-en="Snowflake Schema ERD: Fact_Orders linked to 6 Dimension tables on Snowflake">Lược đồ ERD Snowflake Schema: Fact_Orders kết nối 6 bảng Dimension trên Snowflake</figcaption>
+          </figure>
+        </div>
+
+        <div class="result-block" id="etl">
+          <h3 data-vi="Quy trình biến đổi dữ liệu (ETL)" data-en="ETL Transformation Process">Quy trình biến đổi dữ liệu (ETL)</h3>
+          <p data-vi="Triển khai các Transformation trên Pentaho PDI để xử lý dữ liệu nguồn, đảm bảo tính nhất quán về cấu trúc và thiết lập các mối quan hệ trước khi nạp vào Snowflake." data-en="Implemented Pentaho PDI Transformations to process source data, ensure structural consistency, and establish foreign-key relationships prior to loading into Snowflake.">Triển khai các Transformation trên Pentaho PDI để xử lý dữ liệu nguồn, đảm bảo tính nhất quán về cấu trúc và thiết lập các mối quan hệ trước khi nạp vào Snowflake.</p>
+          <div class="etl-3-grid">
+            <div class="etl-step-card">
+              <strong data-vi="01 — Extract" data-en="01 — Extract">01 — Extract</strong>
+              <p data-vi="Trích xuất dữ liệu từ các tệp CSV chứa thông tin đơn hàng, vận chuyển, tài xế, cửa hàng, trung tâm phân phối, kênh bán hàng và thanh toán." data-en="Extract data from CSV files covering orders, deliveries, drivers, stores, hubs, sales channels, and payments.">Trích xuất dữ liệu từ các tệp CSV chứa thông tin đơn hàng, vận chuyển, tài xế, cửa hàng, trung tâm phân phối, kênh bán hàng và thanh toán.</p>
+            </div>
+            <div class="etl-step-card">
+              <strong data-vi="02 — Transform" data-en="02 — Transform">02 — Transform</strong>
+              <p data-vi="Chuẩn hóa kiểu dữ liệu, xử lý giá trị thiếu, loại bỏ bản ghi trùng lặp, chuẩn hóa giá trị danh mục, tính toán các chỉ số nghiệp vụ và thực hiện Lookup để liên kết các bảng." data-en="Cast data types, handle missing values, deduplicate records, standardize categorical values, calculate business metrics, and perform Stream Lookups.">Chuẩn hóa kiểu dữ liệu, xử lý giá trị thiếu, loại bỏ bản ghi trùng lặp, chuẩn hóa giá trị danh mục, tính toán các chỉ số nghiệp vụ và thực hiện Lookup để liên kết các bảng.</p>
+            </div>
+            <div class="etl-step-card">
+              <strong data-vi="03 — Load" data-en="03 — Load">03 — Load</strong>
+              <p data-vi="Nạp dữ liệu đã xử lý vào 6 bảng Dimension và bảng Fact_Orders trên Snowflake theo trình tự phụ thuộc của mô hình dữ liệu." data-en="Load cleansed data into the 6 Dimension tables and Fact_Orders in Snowflake following schema dependency order.">Nạp dữ liệu đã xử lý vào 6 bảng Dimension và bảng Fact_Orders trên Snowflake theo trình tự phụ thuộc của mô hình dữ liệu.</p>
+            </div>
+          </div>
+          <p data-vi="Từ các mốc thời gian trong vòng đời đơn hàng, thực hiện tính toán 4 chỉ số nghiệp vụ mới (Tổng thời gian hoàn tất đơn hàng, Thời gian chuẩn bị đơn hàng, Thời gian chờ tài xế đến lấy hàng, Thời gian từ lúc lấy hàng đến khi hoàn tất) để đánh giá hiệu suất của từng công đoạn trong quy trình giao nhận." data-en="From order lifecycle timestamps, 4 new duration metrics were computed (Total Order Cycle Time, Order Production Time, Driver Idle Time, and Order Delivery Time) to evaluate performance across every stage of fulfillment.">Từ các mốc thời gian trong vòng đời đơn hàng, thực hiện tính toán 4 chỉ số nghiệp vụ mới (Tổng thời gian hoàn tất đơn hàng, Thời gian chuẩn bị đơn hàng, Thời gian chờ tài xế đến lấy hàng, Thời gian từ lúc lấy hàng đến khi hoàn tất) để đánh giá hiệu suất của từng công đoạn trong quy trình giao nhận.</p>
+          <figure class="dashboard-figure">
+            <button type="button" class="zoom-image is-light" data-zoom aria-label="Phóng to quy trình ETL cho bảng Fact_Orders" data-label-vi="Phóng to quy trình ETL cho bảng Fact_Orders" data-label-en="Enlarge Fact_Orders ETL workflow">
+              <img src="assets/images/ETL_FactOrders_Hieusuatgiaohang.png" alt="Quy trình ETL cho bảng Fact_Orders" data-alt-vi="Quy trình ETL cho bảng Fact_Orders" data-alt-en="ETL pipeline for Fact_Orders" loading="lazy">
+              <span class="zoom-label"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M10 7v6m-3-3h6"/></svg><span data-vi="Phóng to" data-en="Enlarge">Phóng to</span></span>
+            </button>
+            <figcaption data-vi="Quy trình ETL cho bảng Fact_Orders" data-en="ETL workflow for Fact_Orders">Quy trình ETL cho bảng Fact_Orders</figcaption>
+          </figure>
+        </div>
+
+        <div class="result-block" id="automation">
+          <h3 data-vi="Tự động hóa quy trình cập nhật dữ liệu" data-en="Automated Data Update Workflow">Tự động hóa quy trình cập nhật dữ liệu</h3>
+          <p data-vi="Sử dụng Pentaho Job để điều phối các Transformation, đảm bảo các bảng Dimension được xử lý trước bảng Fact theo mối quan hệ phụ thuộc. Quy trình được thiết lập chạy định kỳ vào nửa đêm và gửi thông báo qua Gmail sau khi hoàn tất cập nhật dữ liệu." data-en="Used Pentaho Job to orchestrate Transformations, ensuring all Dimension tables are processed before the Fact table according to dependency order. The workflow runs on a midnight daily schedule and sends Gmail status notifications upon completion.">Sử dụng Pentaho Job để điều phối các Transformation, đảm bảo các bảng Dimension được xử lý trước bảng Fact theo mối quan hệ phụ thuộc. Quy trình được thiết lập chạy định kỳ vào nửa đêm và gửi thông báo qua Gmail sau khi hoàn tất cập nhật dữ liệu.</p>
+          <figure class="dashboard-figure">
+            <button type="button" class="zoom-image is-light" data-zoom aria-label="Phóng to Pentaho Job lập lịch tự động" data-label-vi="Phóng to Pentaho Job lập lịch tự động" data-label-en="Enlarge automated Pentaho Job diagram">
+              <img src="assets/images/Job_LaplichETL_Hieusuatgiaohang.png" alt="Pentaho Job lập lịch chạy ETL tự động hằng ngày và gửi thông báo Gmail" data-alt-vi="Pentaho Job lập lịch chạy ETL tự động hằng ngày và gửi thông báo Gmail" data-alt-en="Automated daily Pentaho ETL Job with Gmail notification" loading="lazy">
+              <span class="zoom-label"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M10 7v6m-3-3h6"/></svg><span data-vi="Phóng to" data-en="Enlarge">Phóng to</span></span>
+            </button>
+            <figcaption data-vi="Pentaho Job điều phối thứ tự nạp Dim → Fact và gửi thông báo qua Gmail" data-en="Pentaho Job orchestrating Dim → Fact load order with automated Gmail alert">Pentaho Job điều phối thứ tự nạp Dim → Fact và gửi thông báo qua Gmail</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="article-section" id="results">
+        <span class="section-kicker" data-vi="Phần 05" data-en="Section 05">Phần 05</span>
+        <h2 data-vi="Kết quả đạt được" data-en="Results">Kết quả đạt được</h2>
+
+        <div class="result-block is-first" id="olap">
+          <h3 data-vi="Phân tích OLAP" data-en="OLAP Analysis">Phân tích OLAP</h3>
+          <div class="derived-panel">
+            <div class="derived-head">
+              <span class="derived-title">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.7.6 1 1.3 1 2.3h6c0-1 .3-1.7 1-2.3A7 7 0 0 0 12 2Z"/></svg>
+                <span data-vi="Key Insights" data-en="Key Insights">Key Insights</span>
+              </span>
+              <div class="source-pills">
+                <span class="source-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6"/></svg>SQL · Snowflake OLAP</span>
+              </div>
+            </div>
+            <ol class="insights">
+              <li data-vi="Thời gian hoàn tất đơn hàng trung bình đạt 156,57 phút, trong khi thời gian vận chuyển thực tế chỉ chiếm 46,85 phút. Gần 70% thời gian chu trình nằm ngoài khâu vận chuyển." data-en="Average order cycle time reaches 156.57 minutes while actual transit time accounts for only 46.85 minutes — nearly 70% of lifecycle time occurs outside delivery transit.">Thời gian hoàn tất đơn hàng trung bình đạt 156,57 phút, trong khi thời gian vận chuyển thực tế chỉ chiếm 46,85 phút. Gần 70% thời gian chu trình nằm ngoài khâu vận chuyển.</li>
+              <li data-vi="São Paulo có khối lượng đơn hàng lớn nhất nhưng tỷ lệ giao đúng hạn thấp nhất, đạt 77,51%. Paraná dẫn đầu với 89,37%, theo tiêu chí thời gian vận chuyển dưới 30 phút." data-en="São Paulo handles the highest order volume yet records the lowest on-time delivery rate (77.51%), while Paraná leads at 89.37% under the 30-minute transit benchmark.">São Paulo có khối lượng đơn hàng lớn nhất nhưng tỷ lệ giao đúng hạn thấp nhất, đạt 77,51%. Paraná dẫn đầu với 89,37%, theo tiêu chí thời gian vận chuyển dưới 30 phút.</li>
+              <li data-vi="Freelance đảm nhận 71,5% số đơn trong phân tích theo loại tài xế và có thời gian hoàn tất đơn trung bình thấp hơn Logistic Operator (116,60 so với 168,38 phút). Tuy nhiên, Logistic Operator có thời gian vận chuyển ngắn hơn (52,49 so với 63,83 phút)." data-en="Freelance drivers account for 71.5% of orders in driver-type analysis with lower average cycle time than Logistic Operators (116.60 vs. 168.38 min), though Logistic Operators achieve shorter transit time (52.49 vs. 63.83 min).">Freelance đảm nhận 71,5% số đơn trong phân tích theo loại tài xế và có thời gian hoàn tất đơn trung bình thấp hơn Logistic Operator (116,60 so với 168,38 phút). Tuy nhiên, Logistic Operator có thời gian vận chuyển ngắn hơn (52,49 so với 63,83 phút).</li>
+              <li data-vi="Hơn 90% số đơn trong phân tích theo ca tập trung vào khung giờ 12h–24h, trong đó ca tối ghi nhận khối lượng đơn hàng và tổng chi phí giao hàng cao nhất." data-en="Over 90% of shift-analyzed orders fall between 12:00 and 24:00, with the evening shift recording the highest order volume and total delivery cost.">Hơn 90% số đơn trong phân tích theo ca tập trung vào khung giờ 12h–24h, trong đó ca tối ghi nhận khối lượng đơn hàng và tổng chi phí giao hàng cao nhất.</li>
+              <li data-vi="Đơn hàng bị hủy chiếm khoảng 4,6% tổng số đơn nhưng vẫn phát sinh 0,49% tổng chi phí giao hàng mà không tạo ra doanh thu." data-en="Canceled orders account for roughly 4.6% of total orders yet still incur 0.49% of total delivery costs without generating revenue.">Đơn hàng bị hủy chiếm khoảng 4,6% tổng số đơn nhưng vẫn phát sinh 0,49% tổng chi phí giao hàng mà không tạo ra doanh thu.</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="result-block" id="dashboard">
+          <h3 data-vi="Power BI Dashboard" data-en="Power BI Dashboard">Power BI Dashboard</h3>
+          <p data-vi="Dashboard cung cấp góc nhìn tổng quan về hoạt động giao nhận thông qua các chỉ số vận hành, xu hướng đơn hàng, hiệu suất tài xế và đặc điểm giao hàng theo khu vực." data-en="The dashboard provides an overview of delivery operations through operational metrics, order trends, driver performance, and regional delivery characteristics.">Dashboard cung cấp góc nhìn tổng quan về hoạt động giao nhận thông qua các chỉ số vận hành, xu hướng đơn hàng, hiệu suất tài xế và đặc điểm giao hàng theo khu vực.</p>
+          <figure class="dashboard-figure">
+            <button type="button" class="zoom-image is-light" data-zoom aria-label="Phóng to Power BI Dashboard hiệu suất giao hàng" data-label-vi="Phóng to Power BI Dashboard hiệu suất giao hàng" data-label-en="Enlarge Delivery Center Power BI Dashboard">
+              <img src="assets/images/Dashboard_Hieusuatgiaohang.png" alt="Dashboard Power BI Delivery Center theo dõi hiệu suất giao hàng" data-alt-vi="Dashboard Power BI Delivery Center theo dõi hiệu suất giao hàng" data-alt-en="Delivery Center Power BI Dashboard" loading="lazy">
+              <span class="zoom-label"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M10 7v6m-3-3h6"/></svg><span data-vi="Phóng to" data-en="Enlarge">Phóng to</span></span>
+            </button>
+            <figcaption data-vi="Power BI Dashboard: Delivery Center" data-en="Power BI Dashboard: Delivery Center">Power BI Dashboard: Delivery Center</figcaption>
+          </figure>
+
+          <div class="derived-panel">
+            <div class="derived-head">
+              <span class="derived-title">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.7.6 1 1.3 1 2.3h6c0-1 .3-1.7 1-2.3A7 7 0 0 0 12 2Z"/></svg>
+                <span data-vi="Key Insights" data-en="Key Insights">Key Insights</span>
+              </span>
+              <div class="source-pills">
+                <span class="source-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5m0 15h17M8 16v-5m5 5V7m5 9v-8"/></svg>Power BI Dashboard</span>
+              </div>
+            </div>
+            <ol class="insights">
+              <li data-vi="Số lượng đơn hàng tăng từ khoảng 75K vào tháng 1 lên 112K vào tháng 3/2021, tương đương mức tăng khoảng 49%." data-en="Order volume rose from approximately 75K in January to 112K in March 2021, representing roughly 49% growth.">Số lượng đơn hàng tăng từ khoảng 75K vào tháng 1 lên 112K vào tháng 3/2021, tương đương mức tăng khoảng 49%.</li>
+              <li data-vi="São Paulo ghi nhận thời gian chờ tài xế lấy hàng trung bình lên tới 124 phút, cho thấy dấu hiệu bất thường trong khâu điều phối và tiếp nhận đơn hàng." data-en="São Paulo records an average driver pickup wait time of 124 minutes, indicating abnormal delays in dispatch and order handoff.">São Paulo ghi nhận thời gian chờ tài xế lấy hàng trung bình lên tới 124 phút, cho thấy dấu hiệu bất thường trong khâu điều phối và tiếp nhận đơn hàng.</li>
+              <li data-vi="Porto Alegre có khoảng cách giao hàng trung bình dài nhất, khoảng 3,2 km. Rio de Janeiro có khoảng cách ngắn nhất, khoảng 2,3 km, nhưng thời gian giao hàng không thấp hơn đáng kể." data-en="Porto Alegre has the longest average delivery distance (~3.2 km), while Rio de Janeiro has the shortest (~2.3 km) without a proportionally lower delivery time.">Porto Alegre có khoảng cách giao hàng trung bình dài nhất, khoảng 3,2 km. Rio de Janeiro có khoảng cách ngắn nhất, khoảng 2,3 km, nhưng thời gian giao hàng không thấp hơn đáng kể.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <a class="project-next" data-local href="bank-marketing.html">
+        <div>
+          <p data-vi="Khám phá dự án tiếp theo" data-en="Explore the next project">Khám phá dự án tiếp theo</p>
+          <strong data-vi="Phân tích và dự đoán chuyển đổi khách hàng trong chiến dịch Telemarketing ngân hàng" data-en="Bank Telemarketing: Customer Conversion Analysis &amp; Prediction">Phân tích và dự đoán chuyển đổi khách hàng trong chiến dịch Telemarketing ngân hàng</strong>
+        </div>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+      </a>
+    </article>
+  </div>
+</main>
+
+<dialog id="image-dialog" aria-label="Xem ảnh phóng to" data-label-vi="Xem ảnh phóng to" data-label-en="Enlarged image">
+  <button type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg><span data-vi="Đóng" data-en="Close">Đóng</span></button>
+  <img alt="">
+</dialog>
+
+<footer class="footer">
+  <div class="container">
+    <p>© 2026 Hà Thị Kiều Oanh</p>
+    <p data-vi="Khoa học dữ liệu &amp; Phân tích kinh doanh" data-en="Data Science &amp; Business Analytics">Khoa học dữ liệu &amp; Phân tích kinh doanh</p>
+    <a href="#top"><span data-vi="Về đầu trang" data-en="Back to top">Về đầu trang</span></a>
+  </div>
+</footer>
+</body>
+</html>
