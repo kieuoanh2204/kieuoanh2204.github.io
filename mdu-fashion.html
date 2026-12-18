@@ -1,2 +1,352 @@
-<!DOCTYPE html>
-<html lang="vi"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Multichannel ELT Pipeline &amp; Data Warehouse – MDU Fashion | Hà Thị Kiều Oanh</title><link href="style.css" rel="stylesheet"/><script defer="" src="main.js"></script></head><body><header class="site-header"><h1>Hà Thị Kiều Oanh</h1><p>Data Analyst | Business Intelligence | Data Analytics</p></header><nav><div class="navlinks"><a href="index.html#about"><span class="" data-en="About" data-vi="Giới thiệu">Giới thiệu</span></a><a href="index.html#projects"><span class="" data-en="Projects" data-vi="Dự án">Dự án</span></a><a href="index.html#skills"><span class="" data-en="Skills" data-vi="Kỹ năng">Kỹ năng</span></a><a data-en="Contact" data-vi="Liên hệ" href="index.html#contact">Liên hệ</a><button id="lang" type="button">EN</button></div></nav><main><section class="detail"><a href="index.html#projects"><span class="" data-en="← All projects" data-vi="← Tất cả dự án">← Tất cả dự án</span></a><p class="eyebrow">CASE STUDY / 03</p><h1 class="" data-en="Multichannel ELT Pipeline &amp; Data Warehouse – MDU Fashion" data-vi="ELT Pipeline &amp; Data Warehouse đa kênh – MDU Fashion">ELT Pipeline &amp; Data Warehouse đa kênh – MDU Fashion</h1><p class="tools">Python · Snowflake · Matillion · Tableau</p><div class="metric"><strong class="" data-en="Orders · Revenue · Customers" data-vi="Đơn hàng · Doanh thu · Khách hàng">Đơn hàng · Doanh thu · Khách hàng</strong></div><h2 class="" data-en="Overview" data-vi="Tổng quan">Tổng quan</h2><p class="" data-en="Integrate and standardize multichannel sales data." data-vi="Tích hợp và chuẩn hóa dữ liệu bán hàng đa kênh.">Tích hợp và chuẩn hóa dữ liệu bán hàng đa kênh.</p><h2 class="" data-en="Methods &amp; results" data-vi="Phương pháp và kết quả">Phương pháp và kết quả</h2><p class="" data-en="Architecture: Python → Snowflake Bronze → Matillion → Silver/Gold → Tableau." data-vi="Kiến trúc Python → Snowflake Bronze → Matillion → Silver/Gold → Tableau.">Kiến trúc Python → Snowflake Bronze → Matillion → Silver/Gold → Tableau.</p><h2 class="" data-en="Insights &amp; recommendations" data-vi="Insight và đề xuất">Insight và đề xuất</h2><p class="" data-en="Snowflake trial expired; architecture and documentation replace a live demo." data-vi="Kết nối Snowflake thử nghiệm đã hết hạn; trình bày kiến trúc và tài liệu thay cho demo trực tiếp.">Kết nối Snowflake thử nghiệm đã hết hạn; trình bày kiến trúc và tài liệu thay cho demo trực tiếp.</p><div class="note"><p class="" data-en="Documentation, dashboard images and individual contributions will be added after reviewing the original report." data-vi="Tài liệu, hình ảnh dashboard và vai trò cá nhân sẽ được bổ sung sau khi kiểm tra báo cáo gốc.">Tài liệu, hình ảnh dashboard và vai trò cá nhân sẽ được bổ sung sau khi kiểm tra báo cáo gốc.</p></div></section></main><footer>© 2026 Hà Thị Kiều Oanh · Data Analyst Portfolio</footer></body></html>
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-vi="Xây dựng ELT Pipeline và Data Warehouse phục vụ phân tích bán hàng đa kênh | Hà Thị Kiều Oanh" data-en="Multichannel Sales ELT Pipeline &amp; Cloud Data Warehouse | Hà Thị Kiều Oanh">Xây dựng ELT Pipeline và Data Warehouse phục vụ phân tích bán hàng đa kênh | Hà Thị Kiều Oanh</title>
+<meta name="description" content="Xây dựng hệ thống kho dữ liệu tập trung, tự động hóa quy trình nạp, chuẩn hóa, tích hợp và cập nhật dữ liệu bán hàng đa kênh cho MDU Fashion với Python, SQL, Snowflake, Matillion, n8n và Tableau." data-vi="Xây dựng hệ thống kho dữ liệu tập trung, tự động hóa quy trình nạp, chuẩn hóa, tích hợp và cập nhật dữ liệu bán hàng đa kênh cho MDU Fashion với Python, SQL, Snowflake, Matillion, n8n và Tableau." data-en="Build a centralized cloud data warehouse and automate data ingestion, standardization, integration, and updates for MDU Fashion multichannel sales using Python, SQL, Snowflake, Matillion, n8n, and Tableau.">
+<meta name="theme-color" content="#1a2a4c">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css?v=20261218-4">
+<script src="main.js?v=20261218-4" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main"><span data-vi="Đến nội dung chính" data-en="Skip to content">Đến nội dung chính</span></a>
+<div id="top"></div>
+<nav class="site-nav" aria-label="Điều hướng chính" data-label-vi="Điều hướng chính" data-label-en="Main navigation">
+  <div class="container nav-inner">
+    <ul class="navigation-links" id="navigation-links">
+      <li><a data-local href="index.html#about"><span data-vi="Giới thiệu" data-en="About">Giới thiệu</span></a></li>
+      <li><a data-local href="index.html#projects"><span data-vi="Dự án" data-en="Projects">Dự án</span></a></li>
+      <li><a data-local href="index.html#skills"><span data-vi="Kỹ năng" data-en="Skills">Kỹ năng</span></a></li>
+      <li><a data-local href="index.html#contact"><span data-vi="Liên hệ" data-en="Contact">Liên hệ</span></a></li>
+    </ul>
+    <div class="language-switch" role="group" aria-label="Ngôn ngữ / Language">
+      <button type="button" data-language="vi" aria-pressed="true" aria-label="Tiếng Việt">VI</button>
+      <button type="button" data-language="en" aria-pressed="false" aria-label="English">EN</button>
+    </div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation-links" aria-label="Mở menu" data-label-vi="Mở menu" data-label-en="Open menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+</nav>
+
+<main id="main">
+  <header class="detail-header">
+    <div class="container">
+      <a class="back-link" data-local href="index.html#projects">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
+        <span data-vi="Tất cả dự án" data-en="All projects">Tất cả dự án</span>
+      </a>
+      <p class="eyebrow" data-vi="Dự án 03 · Thương mại điện tử · ELT &amp; Data Warehouse" data-en="Project 03 · E-commerce · ELT &amp; Data Warehouse">Dự án 03 · Thương mại điện tử · ELT &amp; Data Warehouse</p>
+      <h1 data-vi="Xây dựng hệ thống ELT Pipeline và Data Warehouse phục vụ phân tích bán hàng đa kênh" data-en="Multichannel Sales ELT Pipeline &amp; Cloud Data Warehouse">Xây dựng hệ thống ELT Pipeline và Data Warehouse phục vụ phân tích bán hàng đa kênh</h1>
+      <div class="tags">
+        <span class="tag">Python</span>
+        <span class="tag">SQL</span>
+        <span class="tag">Snowflake</span>
+        <span class="tag">Matillion</span>
+        <span class="tag">n8n</span>
+        <span class="tag">Tableau</span>
+      </div>
+      <div class="detail-actions">
+        <a href="#dashboard" class="btn">
+          <span data-vi="Xem Dashboard" data-en="View Dashboard">Xem Dashboard</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m-6-6 6 6 6-6"/></svg>
+        </a>
+        <a href="#demo-video" class="btn btn-outline">
+          <span data-vi="Xem Video Demo" data-en="Watch Demo Video">Xem Video Demo</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="container detail-layout">
+    <aside class="contents" aria-label="Mục lục" data-label-vi="Mục lục" data-label-en="On this page">
+      <p data-vi="Trong dự án này" data-en="On this page">Trong dự án này</p>
+      <a href="#problem"><span data-vi="01. Bối cảnh vấn đề" data-en="01. Problem statement">01. Bối cảnh vấn đề</span></a>
+      <a href="#data"><span data-vi="02. Tổng quan về dữ liệu" data-en="02. Data overview">02. Tổng quan về dữ liệu</span></a>
+      <a href="#methodology"><span data-vi="03. Phương pháp &amp; Công cụ" data-en="03. Methodology &amp; Tools">03. Phương pháp &amp; Công cụ</span></a>
+      <a href="#results"><span data-vi="04. Kết quả đạt được" data-en="04. Results">04. Kết quả đạt được</span></a>
+      <a class="toc-sub" href="#architecture"><span data-vi="Kiến trúc hệ thống" data-en="System architecture">Kiến trúc hệ thống</span></a>
+      <a class="toc-sub" href="#modeling"><span data-vi="Mô hình hóa dữ liệu" data-en="Data modeling">Mô hình hóa dữ liệu</span></a>
+      <a class="toc-sub" href="#elt-automation"><span data-vi="ELT &amp; Tự động hóa" data-en="ELT &amp; Automation">ELT &amp; Tự động hóa</span></a>
+      <a class="toc-sub" href="#demo-video"><span data-vi="Video demo hệ thống" data-en="System demo video">Video demo hệ thống</span></a>
+      <a class="toc-sub" href="#dashboard"><span data-vi="Dashboard" data-en="Dashboard">Dashboard</span></a>
+      <a class="toc-sub" href="#insights"><span data-vi="Key Insights" data-en="Key insights">Key Insights</span></a>
+    </aside>
+
+    <article class="article-content">
+      <section class="article-section" id="problem">
+        <span class="section-kicker" data-vi="Phần 01" data-en="Section 01">Phần 01</span>
+        <h2 data-vi="Bối cảnh vấn đề" data-en="Problem Statement">Bối cảnh vấn đề</h2>
+        <p data-vi="MDU Fashion là doanh nghiệp kinh doanh thời trang nữ theo mô hình bán hàng đa kênh. Quá trình vận hành phát sinh dữ liệu liên tục từ Shopee, TikTok Shop, Facebook, Zalo, hệ thống quản lý đơn hàng Nhanh.vn và các đơn vị vận chuyển." data-en="MDU Fashion is a women's fashion retailer operating under a multichannel sales model. Daily operations continuously generate data across Shopee, TikTok Shop, Facebook, Zalo, the Nhanh.vn order management system, and shipping partners.">MDU Fashion là doanh nghiệp kinh doanh thời trang nữ theo mô hình bán hàng đa kênh. Quá trình vận hành phát sinh dữ liệu liên tục từ Shopee, TikTok Shop, Facebook, Zalo, hệ thống quản lý đơn hàng Nhanh.vn và các đơn vị vận chuyển.</p>
+        <p data-vi="Tuy nhiên, dữ liệu được lưu trữ phân tán, thiếu tính nhất quán về cấu trúc và chưa có hệ thống dữ liệu tập trung. Quy trình tổng hợp báo cáo chủ yếu thực hiện thủ công bằng Excel và Google Sheets, gây khó khăn trong việc theo dõi hiệu quả kinh doanh và hỗ trợ ra quyết định." data-en="However, this data was stored in silos without structural consistency or a centralized platform. Reporting relied heavily on manual aggregation in Excel and Google Sheets, making it difficult to monitor business performance and support timely decision-making.">Tuy nhiên, dữ liệu được lưu trữ phân tán, thiếu tính nhất quán về cấu trúc và chưa có hệ thống dữ liệu tập trung. Quy trình tổng hợp báo cáo chủ yếu thực hiện thủ công bằng Excel và Google Sheets, gây khó khăn trong việc theo dõi hiệu quả kinh doanh và hỗ trợ ra quyết định.</p>
+        <blockquote class="problem-callout" data-vi="Xây dựng hệ thống ELT Pipeline và Cloud Data Warehouse nhằm tự động hóa quá trình nạp, chuẩn hóa, tích hợp và cập nhật dữ liệu đa nguồn, tạo nền tảng dữ liệu thống nhất phục vụ phân tích kinh doanh và báo cáo quản trị." data-en="Build an ELT Pipeline and Cloud Data Warehouse to automate multi-source data ingestion, standardization, integration, and incremental updates—establishing a unified foundation for business analytics and management reporting.">Xây dựng hệ thống ELT Pipeline và Cloud Data Warehouse nhằm tự động hóa quá trình nạp, chuẩn hóa, tích hợp và cập nhật dữ liệu đa nguồn, tạo nền tảng dữ liệu thống nhất phục vụ phân tích kinh doanh và báo cáo quản trị.</blockquote>
+      </section>
+
+      <section class="article-section" id="data">
+        <span class="section-kicker" data-vi="Phần 02" data-en="Section 02">Phần 02</span>
+        <h2 data-vi="Tổng quan về dữ liệu" data-en="Data Overview">Tổng quan về dữ liệu</h2>
+        <p data-vi="Dự án sử dụng bộ dữ liệu giả định, phản ánh hoạt động kinh doanh trong 3 ngày liên tiếp, bao gồm 12 bảng dữ liệu nguồn dưới định dạng CSV cho mỗi ngày, được chia thành ba nhóm nghiệp vụ chính:" data-en="The project uses a simulated dataset reflecting three consecutive days of business operations, comprising 12 source CSV tables per day organized into three core business domains:">Dự án sử dụng bộ dữ liệu giả định, phản ánh hoạt động kinh doanh trong 3 ngày liên tiếp, bao gồm 12 bảng dữ liệu nguồn dưới định dạng CSV cho mỗi ngày, được chia thành ba nhóm nghiệp vụ chính:</p>
+        <div class="stats-grid">
+          <div class="stat"><strong>3</strong><span data-vi="Ngày dữ liệu liên tiếp" data-en="Consecutive days">Ngày dữ liệu liên tiếp</span></div>
+          <div class="stat"><strong>12</strong><span data-vi="Bảng CSV nguồn / ngày" data-en="Source CSV tables / day">Bảng CSV nguồn / ngày</span></div>
+          <div class="stat"><strong>3</strong><span data-vi="Nhóm nghiệp vụ chính" data-en="Core business domains">Nhóm nghiệp vụ chính</span></div>
+        </div>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th data-vi="Nhóm dữ liệu" data-en="Data Domain">Nhóm dữ liệu</th>
+                <th data-vi="Nội dung" data-en="Contents">Nội dung</th>
+                <th data-vi="Số bảng" data-en="Tables">Số bảng</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-vi="Bán hàng đa kênh" data-en="Multichannel Sales">Bán hàng đa kênh</td>
+                <td data-vi="Đơn hàng và chi tiết đơn hàng từ Shopee, TikTok Shop, Nhanh.vn" data-en="Orders and order details from Shopee, TikTok Shop, and Nhanh.vn">Đơn hàng và chi tiết đơn hàng từ Shopee, TikTok Shop, Nhanh.vn</td>
+                <td><span class="badge-pill">6</span></td>
+              </tr>
+              <tr>
+                <td data-vi="Giao vận và xử lý đơn" data-en="Logistics &amp; Fulfillment">Giao vận và xử lý đơn</td>
+                <td data-vi="Vận đơn, xử lý sự cố, kiểm hàng hoàn" data-en="Waybills, incident handling, and return inspections">Vận đơn, xử lý sự cố, kiểm hàng hoàn</td>
+                <td><span class="badge-pill">3</span></td>
+              </tr>
+              <tr>
+                <td data-vi="Tài chính và đối soát" data-en="Finance &amp; Reconciliation">Tài chính và đối soát</td>
+                <td data-vi="Đối soát vận chuyển, doanh thu TikTok, giao dịch ngân hàng" data-en="Shipping reconciliation, TikTok revenue, and bank transactions">Đối soát vận chuyển, doanh thu TikTok, giao dịch ngân hàng</td>
+                <td><span class="badge-pill">3</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="article-section" id="methodology">
+        <span class="section-kicker" data-vi="Phần 03" data-en="Section 03">Phần 03</span>
+        <h2 data-vi="Phương pháp và công cụ" data-en="Methodology &amp; Tools">Phương pháp và công cụ</h2>
+        <div class="method-grid">
+          <article class="method">
+            <span class="method-index">01</span>
+            <h3>Python</h3>
+            <p data-vi="Tự động đọc và nạp dữ liệu CSV từ nhiều nguồn vào vùng lưu trữ Stage trên Snowflake." data-en="Automate extraction and ingestion of multi-source CSV files into the Snowflake Stage.">Tự động đọc và nạp dữ liệu CSV từ nhiều nguồn vào vùng lưu trữ Stage trên Snowflake.</p>
+            <p class="tool-line">Data Ingestion</p>
+          </article>
+          <article class="method">
+            <span class="method-index">02</span>
+            <h3>SQL</h3>
+            <p data-vi="Viết truy vấn biến đổi, chuẩn hóa cấu trúc dữ liệu, kiểm tra tính toàn vẹn và đối soát chất lượng dữ liệu." data-en="Perform transformations, schema standardization, data integrity checks, and validation.">Viết truy vấn biến đổi, chuẩn hóa cấu trúc dữ liệu, kiểm tra tính toàn vẹn và đối soát chất lượng dữ liệu.</p>
+            <p class="tool-line">Data Transformation &amp; Validation</p>
+          </article>
+          <article class="method">
+            <span class="method-index">03</span>
+            <h3>Snowflake</h3>
+            <p data-vi="Lưu trữ tập trung và vận hành kiến trúc kho dữ liệu đa lớp kết hợp Streams bắt sự kiện thay đổi (CDC)." data-en="Centralized cloud storage and multi-layer data warehouse architecture powered by Snowflake Streams (CDC).">Lưu trữ tập trung và vận hành kiến trúc kho dữ liệu đa lớp kết hợp Streams bắt sự kiện thay đổi (CDC).</p>
+            <p class="tool-line">Cloud Data Platform &amp; Data Warehouse</p>
+          </article>
+          <article class="method">
+            <span class="method-index">04</span>
+            <h3>Matillion</h3>
+            <p data-vi="Thiết kế Orchestration Pipeline và Transformation Jobs thực hiện làm sạch, loại bỏ trùng lặp và nạp tăng trưởng." data-en="Build Orchestration Pipelines and Transformation Jobs for cleansing, deduplication, and incremental loading.">Thiết kế Orchestration Pipeline và Transformation Jobs thực hiện làm sạch, loại bỏ trùng lặp và nạp tăng trưởng.</p>
+            <p class="tool-line">ELT &amp; Data Transformation</p>
+          </article>
+          <article class="method">
+            <span class="method-index">05</span>
+            <h3>n8n</h3>
+            <p data-vi="Điều phối toàn bộ workflow theo lịch định kỳ qua API, kiểm tra trạng thái job và gửi cảnh báo qua Gmail." data-en="Schedule end-to-end workflows via API, monitor job execution status, and send Gmail alerts.">Điều phối toàn bộ workflow theo lịch định kỳ qua API, kiểm tra trạng thái job và gửi cảnh báo qua Gmail.</p>
+            <p class="tool-line">Workflow Automation &amp; Monitoring</p>
+          </article>
+          <article class="method">
+            <span class="method-index">06</span>
+            <h3>Tableau</h3>
+            <p data-vi="Kết nối Gold / DW xây dựng dashboard quản trị theo dõi hiệu suất bán hàng đa kênh và chi phí khuyến mãi." data-en="Connect to the Gold / DW layer to build management dashboards tracking multichannel sales performance and promotion costs.">Kết nối Gold / DW xây dựng dashboard quản trị theo dõi hiệu suất bán hàng đa kênh và chi phí khuyến mãi.</p>
+            <p class="tool-line">Business Intelligence &amp; Visualization</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="article-section" id="results">
+        <span class="section-kicker" data-vi="Phần 04" data-en="Section 04">Phần 04</span>
+        <h2 data-vi="Kết quả đạt được" data-en="Results">Kết quả đạt được</h2>
+
+        <div class="result-block is-first" id="architecture">
+          <h3 data-vi="Kiến trúc hệ thống &amp; Các lớp dữ liệu trên Snowflake" data-en="System Architecture &amp; Snowflake Layers">Kiến trúc hệ thống &amp; Các lớp dữ liệu trên Snowflake</h3>
+          <p data-vi="Hệ thống Data Platform cho MDU Fashion được thiết kế theo kiến trúc Cloud-native, Multi-layer Data Pipeline kết hợp cơ chế Event-Driven Automation." data-en="The MDU Fashion Data Platform follows a Cloud-native, Multi-layer Data Pipeline architecture combined with Event-Driven Automation.">Hệ thống Data Platform cho MDU Fashion được thiết kế theo kiến trúc Cloud-native, Multi-layer Data Pipeline kết hợp cơ chế Event-Driven Automation.</p>
+
+          <figure class="dashboard-figure">
+            <button type="button" class="zoom-image is-light" data-zoom aria-label="Phóng to sơ đồ kiến trúc hệ thống" data-label-vi="Phóng to sơ đồ kiến trúc hệ thống" data-label-en="Enlarge system architecture diagram">
+              <img src="assets/images/mdu-architecture.png" alt="Kiến trúc hệ thống Data Platform cho MDU Fashion: n8n, Snowflake, Matillion DPC, Tableau" data-alt-vi="Kiến trúc hệ thống Data Platform cho MDU Fashion: n8n, Snowflake, Matillion DPC, Tableau" data-alt-en="MDU Fashion Data Platform system architecture: n8n, Snowflake, Matillion DPC, Tableau" loading="lazy">
+              <span class="zoom-label"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M10 7v6m-3-3h6"/></svg><span data-vi="Phóng to" data-en="Enlarge">Phóng to</span></span>
+            </button>
+            <figcaption data-vi="Kiến trúc tổng thể: Cloud-native Multi-layer Data Pipeline kết hợp n8n Automation" data-en="Overall architecture: Cloud-native Multi-layer Data Pipeline with n8n Automation">Kiến trúc tổng thể: Cloud-native Multi-layer Data Pipeline kết hợp n8n Automation</figcaption>
+          </figure>
+
+          <figure class="dashboard-figure">
+            <button type="button" class="zoom-image is-light" data-zoom aria-label="Phóng to luồng xử lý các lớp dữ liệu trên Snowflake" data-label-vi="Phóng to luồng xử lý các lớp dữ liệu trên Snowflake" data-label-en="Enlarge Snowflake data layer flow">
+              <img src="assets/images/mdu-snowflake-layers.png" alt="Luồng xử lý dữ liệu qua các lớp trên Snowflake: Stage, Staging, Bronze, Bronze Streams CDC, WORK, DW và Tableau" data-alt-vi="Luồng xử lý dữ liệu qua các lớp trên Snowflake: Stage, Staging, Bronze, Bronze Streams CDC, WORK, DW và Tableau" data-alt-en="Snowflake data flow: Stage, Staging, Bronze, Bronze Streams CDC, WORK, DW and Tableau" loading="lazy">
+              <span class="zoom-label"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M10 7v6m-3-3h6"/></svg><span data-vi="Phóng to" data-en="Enlarge">Phóng to</span></span>
+            </button>
+            <figcaption data-vi="Thiết kế chi tiết luồng dịch chuyển dữ liệu qua 6 lớp trên Snowflake" data-en="Detailed 6-layer data flow design on Snowflake">Thiết kế chi tiết luồng dịch chuyển dữ liệu qua 6 lớp trên Snowflake</figcaption>
+          </figure>
+
+          <div class="data-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th data-vi="Lớp dữ liệu" data-en="Data Layer">Lớp dữ liệu</th>
+                  <th data-vi="Bản chất kỹ thuật" data-en="Technical Nature">Bản chất kỹ thuật</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Stage</td><td data-vi="Vùng lưu trữ tệp vật lý" data-en="Physical file storage area">Vùng lưu trữ tệp vật lý</td></tr>
+                <tr><td>Staging</td><td data-vi="Bảng cơ sở dữ liệu tạm thời" data-en="Temporary database staging tables">Bảng cơ sở dữ liệu tạm thời</td></tr>
+                <tr><td>Bronze</td><td data-vi="Bảng lưu trữ lịch sử tích lũy" data-en="Cumulative historical storage tables">Bảng lưu trữ lịch sử tích lũy</td></tr>
+                <tr><td>Bronze Streams</td><td data-vi="Bắt sự kiện biến động (CDC)" data-en="Change Data Capture (CDC) stream tracking">Bắt sự kiện biến động (CDC)</td></tr>
+                <tr><td>WORK</td><td data-vi="Bảng bản chụp dữ liệu cố định" data-en="Fixed data snapshot working tables">Bảng bản chụp dữ liệu cố định</td></tr>
+                <tr><td>Gold / DW</td><td data-vi="Kho dữ liệu trung tâm" data-en="Central enterprise data warehouse">Kho dữ liệu trung tâm</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="result-block" id="modeling">
+          <h3 data-vi="Mô hình hóa dữ liệu (Galaxy Schema)" data-en="Data Modeling (Galaxy Schema)">Mô hình hóa dữ liệu (Galaxy Schema)</h3>
+          <p data-vi="Thiết kế Data Warehouse theo mô hình Fact Constellation (Galaxy Schema), gồm 4 bảng Fact và 6 bảng Dimension dùng chung." data-en="The Data Warehouse is modeled using a Fact Constellation (Galaxy Schema), comprising 4 Fact tables and 6 shared Dimension tables.">Thiết kế Data Warehouse theo mô hình Fact Constellation (Galaxy Schema), gồm 4 bảng Fact và 6 bảng Dimension dùng chung.</p>
+          <div class="retail-highlights">
+            <div class="retail-highlight">
+              <strong>4</strong>
+              <p data-vi="Bảng Fact phục vụ phân tích bán hàng, giao vận và đối soát đa kênh" data-en="Fact tables supporting multichannel sales, logistics, and reconciliation analytics">Bảng Fact phục vụ phân tích bán hàng, giao vận và đối soát đa kênh</p>
+            </div>
+            <div class="retail-highlight">
+              <strong>6</strong>
+              <p data-vi="Bảng Dimension dùng chung đảm bảo nhất quán giữa các quy trình nghiệp vụ" data-en="Shared Dimension tables ensuring consistency across business processes">Bảng Dimension dùng chung đảm bảo nhất quán giữa các quy trình nghiệp vụ</p>
+            </div>
+          </div>
+          <figure class="dashboard-figure">
+            <button type="button" class="zoom-image is-light" data-zoom aria-label="Phóng to mô hình Galaxy Schema" data-label-vi="Phóng to mô hình Galaxy Schema" data-label-en="Enlarge Galaxy Schema diagram">
+              <img src="assets/images/mdu-galaxy-schema.png" alt="Mô hình Fact Constellation (Galaxy Schema) với 4 bảng Fact và 6 bảng Dimension dùng chung" data-alt-vi="Mô hình Fact Constellation (Galaxy Schema) với 4 bảng Fact và 6 bảng Dimension dùng chung" data-alt-en="Fact Constellation (Galaxy Schema) with 4 Fact tables and 6 shared Dimension tables" loading="lazy">
+              <span class="zoom-label"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M10 7v6m-3-3h6"/></svg><span data-vi="Phóng to" data-en="Enlarge">Phóng to</span></span>
+            </button>
+            <figcaption data-vi="Tổng quan mô hình Fact Constellation (Galaxy Schema) gồm 4 bảng Fact và 6 bảng Dimension" data-en="Fact Constellation (Galaxy Schema) overview with 4 Fact and 6 Dimension tables">Tổng quan mô hình Fact Constellation (Galaxy Schema) gồm 4 bảng Fact và 6 bảng Dimension</figcaption>
+          </figure>
+          <details class="demo-preview schema-details" open>
+            <summary><span data-vi="[Chi tiết] Chọn để xem sơ đồ chi tiết bảng và thuộc tính (Galaxy Schema ERD)" data-en="[Details] Click to view full table &amp; column Galaxy Schema ERD">[Chi tiết] Chọn để xem sơ đồ chi tiết bảng và thuộc tính (Galaxy Schema ERD)</span></summary>
+            <button type="button" class="zoom-image is-light" data-zoom aria-label="Phóng to sơ đồ ERD chi tiết" data-label-vi="Phóng to sơ đồ ERD chi tiết" data-label-en="Enlarge detailed ERD diagram">
+              <img src="assets/images/mdu-galaxy-schema-detail.png" alt="Sơ đồ ERD chi tiết các bảng Fact và Dimension trong Data Warehouse MDU Fashion" data-alt-vi="Sơ đồ ERD chi tiết các bảng Fact và Dimension trong Data Warehouse MDU Fashion" data-alt-en="Detailed ERD of Fact and Dimension tables in the MDU Fashion Data Warehouse" loading="lazy">
+              <span class="zoom-label"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M10 7v6m-3-3h6"/></svg><span data-vi="Phóng to" data-en="Enlarge">Phóng to</span></span>
+            </button>
+          </details>
+        </div>
+
+        <div class="result-block" id="elt-automation">
+          <h3 data-vi="Quy trình biến đổi dữ liệu (ELT) &amp; Tự động hóa" data-en="ELT Transformation &amp; Workflow Automation">Quy trình biến đổi dữ liệu (ELT) &amp; Tự động hóa</h3>
+          <p data-vi="Triển khai quy trình biến đổi dữ liệu bằng Matillion, thực hiện làm sạch, chuẩn hóa, loại bỏ trùng lặp, đồng nhất cấu trúc và tích hợp dữ liệu từ nhiều nguồn. Kết hợp cơ chế Change Data Capture (CDC) và Incremental Load để nhận diện và xử lý phần dữ liệu phát sinh hoặc thay đổi giữa các lần cập nhật, thay vì xử lý lại toàn bộ dữ liệu." data-en="Implemented ELT transformations in Matillion to cleanse, standardize, deduplicate, unify schemas, and integrate multi-source data. Combined Change Data Capture (CDC) with Incremental Load to detect and process only newly arrived or modified records between updates rather than reprocessing the entire dataset.">Triển khai quy trình biến đổi dữ liệu bằng Matillion, thực hiện làm sạch, chuẩn hóa, loại bỏ trùng lặp, đồng nhất cấu trúc và tích hợp dữ liệu từ nhiều nguồn. Kết hợp cơ chế Change Data Capture (CDC) và Incremental Load để nhận diện và xử lý phần dữ liệu phát sinh hoặc thay đổi giữa các lần cập nhật, thay vì xử lý lại toàn bộ dữ liệu.</p>
+          <figure class="dashboard-figure">
+            <button type="button" class="zoom-image is-light" data-zoom aria-label="Phóng to Orchestration Pipeline trên Matillion" data-label-vi="Phóng to Orchestration Pipeline trên Matillion" data-label-en="Enlarge Matillion Orchestration Pipeline">
+              <img src="assets/images/mdu-elt-pipeline.png" alt="Orchestration Pipeline trên Matillion nạp lần lượt các bảng Dimension và Fact" data-alt-vi="Orchestration Pipeline trên Matillion nạp lần lượt các bảng Dimension và Fact" data-alt-en="Matillion Orchestration Pipeline loading Dimension and Fact tables" loading="lazy">
+              <span class="zoom-label"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M10 7v6m-3-3h6"/></svg><span data-vi="Phóng to" data-en="Enlarge">Phóng to</span></span>
+            </button>
+            <figcaption data-vi="Orchestration Pipeline trên Matillion điều phối các Transformation Jobs cho Dim &amp; Fact" data-en="Matillion Orchestration Pipeline executing Dimension and Fact transformation jobs">Orchestration Pipeline trên Matillion điều phối các Transformation Jobs cho Dim &amp; Fact</figcaption>
+          </figure>
+          <p data-vi="Sử dụng n8n để điều phối toàn bộ quy trình theo lịch định kỳ, từ kích hoạt Python nạp dữ liệu, thực thi Orchestration Job trên Matillion thông qua API, kiểm tra trạng thái xử lý đến gửi thông báo thành công hoặc thất bại qua Gmail." data-en="Used n8n to orchestrate the entire scheduled workflow—from triggering Python data ingestion and executing Matillion Orchestration Jobs via API to polling job status and sending success or failure alerts via Gmail.">Sử dụng n8n để điều phối toàn bộ quy trình theo lịch định kỳ, từ kích hoạt Python nạp dữ liệu, thực thi Orchestration Job trên Matillion thông qua API, kiểm tra trạng thái xử lý đến gửi thông báo thành công hoặc thất bại qua Gmail.</p>
+          <figure class="dashboard-figure">
+            <button type="button" class="zoom-image is-light" data-zoom aria-label="Phóng to quy trình điều phối workflow n8n" data-label-vi="Phóng to quy trình điều phối workflow n8n" data-label-en="Enlarge n8n workflow orchestration">
+              <img src="assets/images/mdu-n8n-workflow.png" alt="Quy trình điều phối workflow trên n8n: Schedule Trigger, HTTP Request, Snowflake, Wait, If và Gmail" data-alt-vi="Quy trình điều phối workflow trên n8n: Schedule Trigger, HTTP Request, Snowflake, Wait, If và Gmail" data-alt-en="n8n workflow orchestration: Schedule Trigger, HTTP Request, Snowflake, Wait, If, and Gmail" loading="lazy">
+              <span class="zoom-label"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M10 7v6m-3-3h6"/></svg><span data-vi="Phóng to" data-en="Enlarge">Phóng to</span></span>
+            </button>
+            <figcaption data-vi="Quy trình điều phối Workflow n8n: kích hoạt định kỳ, chạy Snowflake &amp; Matillion API, kiểm tra trạng thái và gửi thông báo Gmail" data-en="n8n Workflow Orchestration: scheduled trigger, Snowflake &amp; Matillion API execution, status polling, and Gmail notification">Quy trình điều phối Workflow n8n: kích hoạt định kỳ, chạy Snowflake &amp; Matillion API, kiểm tra trạng thái và gửi thông báo Gmail</figcaption>
+          </figure>
+        </div>
+
+        <div class="result-block" id="demo-video">
+          <h3 data-vi="Video demo hệ thống" data-en="System Demo Video">Video demo hệ thống</h3>
+          <p data-vi="Video ghi lại quá trình vận hành thực tế toàn bộ hệ thống từ nạp dữ liệu tự động, biến đổi trên Matillion, điều phối qua n8n đến cập nhật dữ liệu trên Snowflake." data-en="Video recording of the end-to-end pipeline in operation: automated ingestion, Matillion transformations, n8n orchestration, and Snowflake warehouse updates.">Video ghi lại quá trình vận hành thực tế toàn bộ hệ thống từ nạp dữ liệu tự động, biến đổi trên Matillion, điều phối qua n8n đến cập nhật dữ liệu trên Snowflake.</p>
+          <div class="video-frame">
+            <video controls preload="metadata" playsinline poster="assets/images/mdu-architecture.png">
+              <source src="assets/images/mdu-demo.mp4" type="video/mp4">
+              <span data-vi="Trình duyệt của bạn không hỗ trợ phát video trực tiếp." data-en="Your browser does not support inline video playback.">Trình duyệt của bạn không hỗ trợ phát video trực tiếp.</span>
+            </video>
+          </div>
+        </div>
+
+        <div class="result-block" id="dashboard">
+          <h3 data-vi="Dashboard theo dõi hiệu suất bán hàng" data-en="Sales Performance Dashboard">Dashboard theo dõi hiệu suất bán hàng</h3>
+          <p data-vi="Dashboard Tableau gồm 2 trang báo cáo trực quan giúp theo dõi tổng quan doanh thu, đơn hàng, tỷ lệ theo kênh, phân bố địa lý, nhóm sản phẩm chủ lực (Pareto) và chi phí khuyến mãi. Bấm vào từng ảnh để phóng to chi tiết." data-en="A two-page Tableau dashboard tracking total sales, orders, channel shares, geographic density, Pareto product revenue, and promotion costs. Click any image to enlarge.">Dashboard Tableau gồm 2 trang báo cáo trực quan giúp theo dõi tổng quan doanh thu, đơn hàng, tỷ lệ theo kênh, phân bố địa lý, nhóm sản phẩm chủ lực (Pareto) và chi phí khuyến mãi. Bấm vào từng ảnh để phóng to chi tiết.</p>
+          <div class="dashboard-stack">
+            <figure class="dashboard-figure">
+              <button type="button" class="zoom-image is-light" data-zoom aria-label="Phóng to Dashboard trang 1 — KPIs Overview" data-label-vi="Phóng to Dashboard trang 1 — KPIs Overview" data-label-en="Enlarge Dashboard page 1 — KPIs Overview">
+                <img src="assets/images/mdu-dashboard-page-1.png" alt="Dashboard MDU Fashion trang 1: KPIs Overview" data-alt-vi="Dashboard MDU Fashion trang 1: KPIs Overview" data-alt-en="MDU Fashion Dashboard Page 1: KPIs Overview" loading="lazy">
+                <span class="zoom-label"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M10 7v6m-3-3h6"/></svg><span data-vi="Phóng to" data-en="Enlarge">Phóng to</span></span>
+              </button>
+              <figcaption data-vi="Trang 1 · KPIs Overview: Tổng quan doanh thu, đơn hàng, AOV, khách hàng, cơ cấu kênh bán và bản đồ phân bố đơn hàng" data-en="Page 1 · KPIs Overview: Sales, orders, AOV, customers, platform breakdown, and geographic sales density">Trang 1 · KPIs Overview: Tổng quan doanh thu, đơn hàng, AOV, khách hàng, cơ cấu kênh bán và bản đồ phân bố đơn hàng</figcaption>
+            </figure>
+            <figure class="dashboard-figure">
+              <button type="button" class="zoom-image is-light" data-zoom aria-label="Phóng to Dashboard trang 2 — In details" data-label-vi="Phóng to Dashboard trang 2 — In details" data-label-en="Enlarge Dashboard page 2 — In details">
+                <img src="assets/images/mdu-dashboard-page-2.png" alt="Dashboard MDU Fashion trang 2: In details" data-alt-vi="Dashboard MDU Fashion trang 2: In details" data-alt-en="MDU Fashion Dashboard Page 2: In details" loading="lazy">
+                <span class="zoom-label"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M10 7v6m-3-3h6"/></svg><span data-vi="Phóng to" data-en="Enlarge">Phóng to</span></span>
+              </button>
+              <figcaption data-vi="Trang 2 · In details: Top 10 sản phẩm bán chạy, phân tích Pareto doanh thu sản phẩm và chi phí khuyến mãi theo nền tảng" data-en="Page 2 · In details: Top 10 best-selling products, product revenue Pareto analysis, and promotion costs by platform">Trang 2 · In details: Top 10 sản phẩm bán chạy, phân tích Pareto doanh thu sản phẩm và chi phí khuyến mãi theo nền tảng</figcaption>
+            </figure>
+          </div>
+          <a href="assets/images/mdu-dashboard.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <span data-vi="Mở file PDF Dashboard" data-en="Open Dashboard PDF">Mở file PDF Dashboard</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg>
+          </a>
+        </div>
+
+        <div class="result-block" id="insights">
+          <h3 data-vi="Key Insights" data-en="Key Insights">Key Insights</h3>
+          <ol class="insights">
+            <li data-vi="Nhanh.vn chiếm gần 45% tổng số đơn hàng, tiếp theo là TikTok Shop và Shopee." data-en="Nhanh.vn accounts for nearly 45% of total orders, followed by TikTok Shop and Shopee.">Nhanh.vn chiếm gần 45% tổng số đơn hàng, tiếp theo là TikTok Shop và Shopee.</li>
+            <li data-vi="Doanh thu tập trung vào một nhóm nhỏ sản phẩm chủ lực theo xu hướng Pareto." data-en="Revenue is concentrated in a small group of core products following a Pareto pattern.">Doanh thu tập trung vào một nhóm nhỏ sản phẩm chủ lực theo xu hướng Pareto.</li>
+            <li data-vi="Đơn hàng tập trung tại Hà Nội, Đà Nẵng và TP. Hồ Chí Minh." data-en="Orders are heavily concentrated in Hanoi, Da Nang, and Ho Chi Minh City.">Đơn hàng tập trung tại Hà Nội, Đà Nẵng và TP. Hồ Chí Minh.</li>
+            <li data-vi="Nhanh.vn và TikTok Shop có chi phí khuyến mãi lớn." data-en="Nhanh.vn and TikTok Shop incur substantial promotional costs.">Nhanh.vn và TikTok Shop có chi phí khuyến mãi lớn.</li>
+          </ol>
+        </div>
+      </section>
+
+      <a class="project-next" data-local href="bank-marketing.html">
+        <div>
+          <p data-vi="Khám phá dự án tiếp theo" data-en="Explore the next project">Khám phá dự án tiếp theo</p>
+          <strong data-vi="Phân tích và dự đoán chuyển đổi khách hàng trong chiến dịch Telemarketing ngân hàng" data-en="Bank Telemarketing: Customer Conversion Analysis &amp; Prediction">Phân tích và dự đoán chuyển đổi khách hàng trong chiến dịch Telemarketing ngân hàng</strong>
+        </div>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+      </a>
+    </article>
+  </div>
+
+  <section id="contact" class="contact-section">
+    <div class="container contact-layout">
+      <div>
+        <p class="eyebrow" data-vi="Liên hệ" data-en="Contact">Liên hệ</p>
+        <h2 data-vi="Kết nối với tôi" data-en="Let’s connect">Kết nối với tôi</h2>
+        <p data-vi="Cùng trao đổi về dữ liệu, các dự án và cơ hội làm việc." data-en="Let’s talk about data, projects and opportunities to work together.">Cùng trao đổi về dữ liệu, các dự án và cơ hội làm việc.</p>
+      </div>
+      <div class="contact-links">
+        <a href="tel:0962717945"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>0962717945</a>
+        <a href="mailto:kieuoanh220405@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>kieuoanh220405@gmail.com</a>
+        <a href="https://public.tableau.com/app/profile/oanh.ha3535/vizzes" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18M6 6v5M3.5 8.5h5M18 13v5m-2.5-2.5h5M6 16v5m-2.5-2.5h5M18 3v5m-2.5-2.5h5"/></svg>Tableau Public<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg></a>
+        <a href="assets/documents/Ha-Thi-Kieu-Oanh-CV.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg><span data-vi="Tải CV của tôi" data-en="Download my CV">Tải CV của tôi</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog id="image-dialog" aria-label="Xem ảnh phóng to" data-label-vi="Xem ảnh phóng to" data-label-en="Enlarged image">
+  <button type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg><span data-vi="Đóng" data-en="Close">Đóng</span></button>
+  <img alt="">
+</dialog>
+
+<footer class="footer">
+  <div class="container">
+    <p>© 2026 Hà Thị Kiều Oanh</p>
+    <p data-vi="Khoa học dữ liệu &amp; Phân tích kinh doanh" data-en="Data Science &amp; Business Analytics">Khoa học dữ liệu &amp; Phân tích kinh doanh</p>
+    <a href="#top"><span data-vi="Về đầu trang" data-en="Back to top">Về đầu trang</span></a>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,14 +1,272 @@
 <!doctype html>
-<html lang="vi"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-vi="Phân tích và dự đoán chuyển đổi khách hàng trong chiến dịch Telemarketing ngân hàng | Hà Thị Kiều Oanh" data-en="Bank Telemarketing: Customer Conversion Analysis &amp; Prediction | Hà Thị Kiều Oanh">Phân tích và dự đoán chuyển đổi khách hàng trong chiến dịch Telemarketing ngân hàng | Hà Thị Kiều Oanh</title><meta name="description" content="Phân tích hiệu quả chiến dịch Telemarketing, khám phá hành vi khách hàng, phân khúc khách hàng và xây dựng mô hình dự đoán khả năng đăng ký tiền gửi kỳ hạn nhằm hỗ trợ tối ưu chiến lược tiếp thị." data-vi="Phân tích hiệu quả chiến dịch Telemarketing, khám phá hành vi khách hàng, phân khúc khách hàng và xây dựng mô hình dự đoán khả năng đăng ký tiền gửi kỳ hạn nhằm hỗ trợ tối ưu chiến lược tiếp thị." data-en="Analyze telemarketing performance, explore customer behavior, segment customers and predict term deposit subscriptions to support more effective marketing strategies.">
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-vi="Phân tích và dự đoán chuyển đổi khách hàng trong chiến dịch Telemarketing ngân hàng | Hà Thị Kiều Oanh" data-en="Bank Telemarketing: Customer Conversion Analysis &amp; Prediction | Hà Thị Kiều Oanh">Phân tích và dự đoán chuyển đổi khách hàng trong chiến dịch Telemarketing ngân hàng | Hà Thị Kiều Oanh</title>
+<meta name="description" content="Phân tích hiệu quả chiến dịch Telemarketing, khám phá hành vi khách hàng, phân khúc khách hàng và xây dựng mô hình dự đoán khả năng đăng ký tiền gửi kỳ hạn nhằm hỗ trợ tối ưu chiến lược tiếp thị." data-vi="Phân tích hiệu quả chiến dịch Telemarketing, khám phá hành vi khách hàng, phân khúc khách hàng và xây dựng mô hình dự đoán khả năng đăng ký tiền gửi kỳ hạn nhằm hỗ trợ tối ưu chiến lược tiếp thị." data-en="Analyze telemarketing performance, explore customer behavior, segment customers and predict term deposit subscriptions to support more effective marketing strategies.">
 <meta name="theme-color" content="#1a2a4c">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="style.css?v=20261216"><script src="main.js?v=20261216" defer></script>
-</head><body><a class="skip-link" href="#main"><span data-vi="Đến nội dung chính" data-en="Skip to content">Đến nội dung chính</span></a><div id="top"></div><nav class="site-nav" aria-label="Điều hướng chính" data-label-vi="Điều hướng chính" data-label-en="Main navigation"><div class="container nav-inner">
-<a class="brand" data-local href="index.html" aria-label="Kiều Oanh — Trang chủ" data-label-vi="Kiều Oanh — Trang chủ" data-label-en="Kiều Oanh — Home">Oanh<span>.</span></a>
-<ul class="navigation-links" id="navigation-links"><li><a data-local href="index.html#about"><span data-vi="Giới thiệu" data-en="About">Giới thiệu</span></a></li><li><a data-local href="index.html#projects"><span data-vi="Dự án" data-en="Projects">Dự án</span></a></li><li><a data-local href="index.html#skills"><span data-vi="Kỹ năng" data-en="Skills">Kỹ năng</span></a></li><li><a data-local href="index.html#contact"><span data-vi="Liên hệ" data-en="Contact">Liên hệ</span></a></li></ul>
-<div class="language-switch" role="group" aria-label="Ngôn ngữ / Language"><button type="button" data-language="vi" aria-pressed="true" aria-label="Tiếng Việt">VI</button><button type="button" data-language="en" aria-pressed="false" aria-label="English">EN</button></div>
-<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation-links" aria-label="Mở menu" data-label-vi="Mở menu" data-label-en="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></div></nav><main id="main"><header class="detail-header"><div class="container"><a class="back-link" data-local href="index.html#projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg><span data-vi="Tất cả dự án" data-en="All projects">Tất cả dự án</span></a><p class="eyebrow" data-vi="Dự án 01 · Ngân hàng" data-en="Project 01 · Banking">Dự án 01 · Ngân hàng</p><h1 data-vi="Phân tích và dự đoán chuyển đổi khách hàng trong chiến dịch Telemarketing ngân hàng" data-en="Bank Telemarketing: Customer Conversion Analysis &amp; Prediction">Phân tích và dự đoán chuyển đổi khách hàng trong chiến dịch Telemarketing ngân hàng</h1><div class="tags"><span class="tag">Python</span><span class="tag">Tableau</span><span class="tag">Machine Learning</span></div><div class="detail-actions"><a href="https://public.tableau.com/app/profile/oanh.ha3535/viz/BankMarketingCampaign_17973627491050/Story1" target="_blank" rel="noopener noreferrer" class="btn"><span data-vi="Xem Tableau dashboard" data-en="View Tableau dashboard">Xem Tableau dashboard</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg></a></div></div></header><div class="container detail-layout"><aside class="contents" aria-label="Mục lục" data-label-vi="Mục lục" data-label-en="On this page"><p data-vi="Trong dự án này" data-en="On this page">Trong dự án này</p><a href="#problem"><span data-vi="Bài toán" data-en="Problem statement">Bài toán</span></a><a href="#data"><span data-vi="Tổng quan dữ liệu" data-en="Dataset overview">Tổng quan dữ liệu</span></a><a href="#methodology"><span data-vi="Phương pháp &amp; Công cụ" data-en="Methodology &amp; Tools">Phương pháp &amp; Công cụ</span></a><a href="#findings"><span data-vi="Kết quả phân tích" data-en="Key findings">Kết quả phân tích</span></a><a href="#segmentation"><span data-vi="Phân khúc khách hàng" data-en="Customer segmentation">Phân khúc khách hàng</span></a><a href="#modeling"><span data-vi="Mô hình dự đoán" data-en="Predictive modeling">Mô hình dự đoán</span></a><a href="#dashboard"><span data-vi="Dashboard" data-en="Dashboard">Dashboard</span></a></aside><article class="article-content"><section class="article-section" id="problem"><h2 data-vi="Bài toán kinh doanh" data-en="Problem statement">Bài toán kinh doanh</h2><p data-vi="Tiền gửi có kỳ hạn là sản phẩm cốt lõi của ngân hàng bán lẻ. Tuy nhiên, các chiến dịch Telemarketing truyền thống còn nhiều hạn chế do tiếp cận đại trà, chi phí cao và tỷ lệ chuyển đổi thấp." data-en="Term deposits are a core retail banking product. Traditional telemarketing campaigns face challenges from broad targeting, high costs and low conversion rates.">Tiền gửi có kỳ hạn là sản phẩm cốt lõi của ngân hàng bán lẻ. Tuy nhiên, các chiến dịch Telemarketing truyền thống còn nhiều hạn chế do tiếp cận đại trà, chi phí cao và tỷ lệ chuyển đổi thấp.</p><blockquote class="problem-callout" data-vi="Làm thế nào để xác định và dự đoán khách hàng có khả năng đăng ký cao từ dữ liệu chiến dịch trước đó?" data-en="How can previous campaign data help identify and predict the customers most likely to subscribe?">Làm thế nào để xác định và dự đoán khách hàng có khả năng đăng ký cao từ dữ liệu chiến dịch trước đó?</blockquote></section><section class="article-section" id="data"><h2 data-vi="Tổng quan dữ liệu" data-en="Dataset overview">Tổng quan dữ liệu</h2><p data-vi="Dự án sử dụng bộ dữ liệu Bank Marketing từ UCI Machine Learning Repository, gồm 11.162 bản ghi và 17 biến, phản ánh đặc điểm nhân khẩu học, tình trạng tài chính, thông tin chiến dịch và lịch sử tương tác của khách hàng. Biến mục tiêu là khả năng đăng ký tiền gửi có kỳ hạn (Yes/No)." data-en="The project uses the Bank Marketing Dataset from the UCI Machine Learning Repository: 11,162 records and 17 variables covering demographics, financial status, campaign information and customer interaction history. The target is term deposit subscription (Yes/No).">Dự án sử dụng bộ dữ liệu Bank Marketing từ UCI Machine Learning Repository, gồm 11.162 bản ghi và 17 biến, phản ánh đặc điểm nhân khẩu học, tình trạng tài chính, thông tin chiến dịch và lịch sử tương tác của khách hàng. Biến mục tiêu là khả năng đăng ký tiền gửi có kỳ hạn (Yes/No).</p><div class="stats-grid"><div class="stat"><strong data-vi="11.162" data-en="11,162">11.162</strong><span data-vi="Bản ghi khách hàng" data-en="Customer records">Bản ghi khách hàng</span></div><div class="stat"><strong data-vi="17" data-en="17">17</strong><span data-vi="Biến dữ liệu" data-en="Variables">Biến dữ liệu</span></div><div class="stat"><strong data-vi="Yes / No" data-en="Yes / No">Yes / No</strong><span data-vi="Biến mục tiêu" data-en="Target variable">Biến mục tiêu</span></div></div><p class="source-line" data-vi="Nguồn: UCI Machine Learning Repository · Bank Marketing Dataset" data-en="Source: UCI Machine Learning Repository · Bank Marketing Dataset">Nguồn: UCI Machine Learning Repository · Bank Marketing Dataset</p></section><section class="article-section" id="methodology"><h2 data-vi="Phương pháp &amp; Công cụ" data-en="Methodology &amp; Tools">Phương pháp &amp; Công cụ</h2><div class="method-grid"><article class="method"><span class="method-index">01</span><h3 data-vi="Phân tích khám phá dữ liệu" data-en="Exploratory Data Analysis">Phân tích khám phá dữ liệu</h3><p data-vi="Sử dụng thống kê mô tả, phân tích đơn biến và phân tích hai biến để khám phá đặc điểm dữ liệu, xác định mối quan hệ giữa đặc điểm khách hàng, yếu tố chiến dịch và khả năng đăng ký tiền gửi." data-en="Use descriptive statistics, univariate and bivariate analysis to explore the data and identify relationships between customer characteristics, campaign factors and deposit subscriptions.">Sử dụng thống kê mô tả, phân tích đơn biến và phân tích hai biến để khám phá đặc điểm dữ liệu, xác định mối quan hệ giữa đặc điểm khách hàng, yếu tố chiến dịch và khả năng đăng ký tiền gửi.</p><p class="tool-line">Python · Descriptive Statistics · Univariate & Bivariate Analysis</p></article><article class="method"><span class="method-index">02</span><h3 data-vi="Phân tích CRM &amp; Trực quan hóa" data-en="CRM Analytics &amp; Visualization">Phân tích CRM &amp; Trực quan hóa</h3><p data-vi="Xây dựng hệ thống 3 dashboard tương tác nhằm theo dõi KPI, phân tích chân dung khách hàng và đánh giá hiệu quả chiến dịch Telemarketing." data-en="Build three interactive dashboards to track KPIs, analyze customer profiles and evaluate telemarketing campaign performance.">Xây dựng hệ thống 3 dashboard tương tác nhằm theo dõi KPI, phân tích chân dung khách hàng và đánh giá hiệu quả chiến dịch Telemarketing.</p><p class="tool-line">Tableau · KPI Analysis · CRM Analytics</p></article><article class="method"><span class="method-index">03</span><h3 data-vi="Phân khúc khách hàng" data-en="Customer Segmentation">Phân khúc khách hàng</h3><p data-vi="Sử dụng Elbow Method để lựa chọn số cụm tối ưu, áp dụng K-Prototypes để phân khúc khách hàng dựa trên đặc điểm nhân khẩu học, tình trạng tài chính và lịch sử tương tác." data-en="Use the Elbow Method to select the optimal number of clusters and apply K-Prototypes to segment customers by demographics, financial status and interaction history.">Sử dụng Elbow Method để lựa chọn số cụm tối ưu, áp dụng K-Prototypes để phân khúc khách hàng dựa trên đặc điểm nhân khẩu học, tình trạng tài chính và lịch sử tương tác.</p><p class="tool-line">Python · K-Prototypes · Elbow Method · PCA</p></article><article class="method"><span class="method-index">04</span><h3 data-vi="Mô hình dự đoán" data-en="Predictive Modeling">Mô hình dự đoán</h3><p data-vi="Xây dựng và so sánh 4 mô hình phân loại: Logistic Regression, Decision Tree, Random Forest và Gradient Boosting. Áp dụng GridSearchCV để tối ưu siêu tham số và Cross-validation để đánh giá tính ổn định của mô hình." data-en="Build and compare four classifiers: Logistic Regression, Decision Tree, Random Forest and Gradient Boosting. Apply GridSearchCV for hyperparameter tuning and cross-validation to assess model stability.">Xây dựng và so sánh 4 mô hình phân loại: Logistic Regression, Decision Tree, Random Forest và Gradient Boosting. Áp dụng GridSearchCV để tối ưu siêu tham số và Cross-validation để đánh giá tính ổn định của mô hình.</p><p class="tool-line">Python · Scikit-learn · Classification · Hyperparameter Tuning</p></article></div></section><section class="article-section" id="findings"><h2 data-vi="Kết quả phân tích" data-en="Key findings">Kết quả phân tích</h2><ol class="insights"><li data-vi="Lịch sử tương tác và thời lượng cuộc gọi có mối liên hệ nổi bật với khả năng chuyển đổi. Khách hàng từng có kết quả chiến dịch thành công đạt tỷ lệ đăng ký khoảng 91,3%." data-en="Interaction history and call duration have a strong relationship with conversion. Customers with a successful previous campaign outcome have a subscription rate of approximately 91.3%.">Lịch sử tương tác và thời lượng cuộc gọi có mối liên hệ nổi bật với khả năng chuyển đổi. Khách hàng từng có kết quả chiến dịch thành công đạt tỷ lệ đăng ký khoảng 91,3%.</li><li data-vi="Hiệu quả chuyển đổi không tăng tuyến tính theo số lần liên hệ. Tỷ lệ đăng ký cao nhất ở mức 1–2 lần gọi, trong khi khoảng thời gian tái tiếp cận 30–90 ngày ghi nhận hiệu quả tốt nhất." data-en="Conversion does not increase linearly with contact frequency. Subscription rates are highest with 1–2 calls, while follow-up intervals of 30–90 days show the best results.">Hiệu quả chuyển đổi không tăng tuyến tính theo số lần liên hệ. Tỷ lệ đăng ký cao nhất ở mức 1–2 lần gọi, trong khi khoảng thời gian tái tiếp cận 30–90 ngày ghi nhận hiệu quả tốt nhất.</li><li data-vi="Nhóm 26–45 tuổi chiếm phần lớn khách hàng được tiếp cận nhưng không phải nhóm có tỷ lệ chuyển đổi cao nhất. Sinh viên, người nghỉ hưu và khách hàng có tài chính ổn định cho thấy tiềm năng chuyển đổi cao hơn." data-en="Customers aged 26–45 make up most of the outreach but do not have the highest conversion rate. Students, retirees and financially stable customers show greater conversion potential.">Nhóm 26–45 tuổi chiếm phần lớn khách hàng được tiếp cận nhưng không phải nhóm có tỷ lệ chuyển đổi cao nhất. Sinh viên, người nghỉ hưu và khách hàng có tài chính ổn định cho thấy tiềm năng chuyển đổi cao hơn.</li><li data-vi="Tháng 5 ghi nhận quy mô tiếp cận lớn nhất nhưng tỷ lệ chuyển đổi tương đối thấp, cho thấy việc mở rộng phạm vi tiếp cận không đồng nghĩa với nâng cao hiệu suất marketing." data-en="May has the largest outreach volume but a relatively low conversion rate, showing that broader reach does not necessarily improve marketing performance.">Tháng 5 ghi nhận quy mô tiếp cận lớn nhất nhưng tỷ lệ chuyển đổi tương đối thấp, cho thấy việc mở rộng phạm vi tiếp cận không đồng nghĩa với nâng cao hiệu suất marketing.</li><li data-vi="Hiệu quả marketing không chỉ phụ thuộc vào quy mô tiếp cận mà còn nằm ở khả năng lựa chọn đúng khách hàng, đúng thời điểm và tối ưu chất lượng tương tác." data-en="Marketing performance depends on choosing the right customers, timing outreach well and improving interaction quality, alongside campaign reach.">Hiệu quả marketing không chỉ phụ thuộc vào quy mô tiếp cận mà còn nằm ở khả năng lựa chọn đúng khách hàng, đúng thời điểm và tối ưu chất lượng tương tác.</li></ol></section><section class="article-section" id="segmentation"><h2 data-vi="Phân khúc khách hàng" data-en="Customer segmentation">Phân khúc khách hàng</h2><p data-vi="K-Prototypes xác định 5 phân khúc khách hàng. Cluster 2 có tỷ lệ chuyển đổi cao nhất (65,9%), là nhóm nên ưu tiên trong chiến lược tiếp cận." data-en="K-Prototypes identifies five customer segments. Cluster 2 has the highest conversion rate (65.9%) and should be prioritized for outreach.">K-Prototypes xác định 5 phân khúc khách hàng. Cluster 2 có tỷ lệ chuyển đổi cao nhất (65,9%), là nhóm nên ưu tiên trong chiến lược tiếp cận.</p><div class="chart-panel"><h3 data-vi="Tỷ lệ chuyển đổi theo phân khúc" data-en="Conversion rate by cluster">Tỷ lệ chuyển đổi theo phân khúc</h3><p class="chart-subtitle" data-vi="Tỷ lệ khách hàng đăng ký tiền gửi có kỳ hạn (deposit = yes)" data-en="Share of customers subscribing to a term deposit (deposit = yes)">Tỷ lệ khách hàng đăng ký tiền gửi có kỳ hạn (deposit = yes)</p><div class="cluster-plot"><div class="cluster-axis" aria-hidden="true"><span>80%</span><span>60%</span><span>40%</span><span>20%</span><span>0%</span></div><div class="cluster-chart" role="img" aria-label="Cụm 0: 49,2%; Cụm 1: 32,1%; Cụm 2: 65,9%; Cụm 3: 31,5%; Cụm 4: 46,8%" data-label-vi="Cụm 0: 49,2%; Cụm 1: 32,1%; Cụm 2: 65,9%; Cụm 3: 31,5%; Cụm 4: 46,8%" data-label-en="Cluster 0: 49.2%; Cluster 1: 32.1%; Cluster 2: 65.9%; Cluster 3: 31.5%; Cluster 4: 46.8%"><div class="cluster-column"><div class="cluster-bar" style="--value:61.5"><span class="cluster-value" data-vi="49,2%" data-en="49.2%">49,2%</span></div></div><div class="cluster-column"><div class="cluster-bar" style="--value:40.125"><span class="cluster-value" data-vi="32,1%" data-en="32.1%">32,1%</span></div></div><div class="cluster-column"><div class="cluster-bar best" style="--value:82.375"><span class="cluster-value" data-vi="65,9%" data-en="65.9%">65,9%</span></div></div><div class="cluster-column"><div class="cluster-bar" style="--value:39.375"><span class="cluster-value" data-vi="31,5%" data-en="31.5%">31,5%</span></div></div><div class="cluster-column"><div class="cluster-bar" style="--value:58.5"><span class="cluster-value" data-vi="46,8%" data-en="46.8%">46,8%</span></div></div></div><div class="cluster-labels"><span data-vi="Cụm 0" data-en="Cluster 0">Cụm 0</span><span data-vi="Cụm 1" data-en="Cluster 1">Cụm 1</span><span data-vi="Cụm 2" data-en="Cluster 2">Cụm 2</span><span data-vi="Cụm 3" data-en="Cluster 3">Cụm 3</span><span data-vi="Cụm 4" data-en="Cluster 4">Cụm 4</span></div></div><div class="cluster-key"><p><strong data-vi="Cụm 2" data-en="Cluster 2">Cụm 2</strong><span data-vi="Khách hàng đã có lịch sử tương tác; tiềm năng rất cao." data-en="Customers with previous interaction history; very high potential.">Khách hàng đã có lịch sử tương tác; tiềm năng rất cao.</span></p><p><strong data-vi="Cụm 0" data-en="Cluster 0">Cụm 0</strong><span data-vi="Khách hàng lớn tuổi, nghỉ hưu, tài chính ổn định; tiềm năng khá." data-en="Older, retired and financially stable customers; good potential.">Khách hàng lớn tuổi, nghỉ hưu, tài chính ổn định; tiềm năng khá.</span></p><p><strong data-vi="Cụm 4" data-en="Cluster 4">Cụm 4</strong><span data-vi="Khách hàng trẻ, độc thân; tiềm năng trung bình khá." data-en="Young, single customers; moderately good potential.">Khách hàng trẻ, độc thân; tiềm năng trung bình khá.</span></p><p><strong data-vi="Cụm 1" data-en="Cluster 1">Cụm 1</strong><span data-vi="Khách hàng bị liên hệ nhiều nhưng hiệu quả thấp." data-en="Frequently contacted customers with low conversion.">Khách hàng bị liên hệ nhiều nhưng hiệu quả thấp.</span></p><p><strong data-vi="Cụm 3" data-en="Cluster 3">Cụm 3</strong><span data-vi="Khách hàng có tài chính yếu hơn; tiềm năng thấp." data-en="Customers with weaker financial profiles; low potential.">Khách hàng có tài chính yếu hơn; tiềm năng thấp.</span></p></div></div></section><section class="article-section" id="modeling"><h2 data-vi="Mô hình dự đoán" data-en="Predictive modeling">Mô hình dự đoán</h2><div class="chart-panel"><h3 data-vi="Mô hình có kết quả tốt nhất" data-en="Best-performing model">Mô hình có kết quả tốt nhất</h3><p class="model-name">Gradient Boosting</p><div class="model-metrics"><div><strong data-vi="86,07%" data-en="86.07%">86,07%</strong><span>Accuracy</span></div><div><strong data-vi="83,74%" data-en="83.74%">83,74%</strong><span>Precision</span></div><div><strong data-vi="87,62%" data-en="87.62%">87,62%</strong><span>Recall</span></div><div><strong data-vi="85,64%" data-en="85.64%">85,64%</strong><span>F1-score</span></div><div><strong data-vi="92,77%" data-en="92.77%">92,77%</strong><span>ROC-AUC</span></div></div><div class="model-comparison"><h4 data-vi="So sánh mô hình — Accuracy" data-en="Model comparison — Accuracy">So sánh mô hình — Accuracy</h4><div class="model-row"><div class="model-row-label"><span>Gradient Boosting</span><span data-vi="86,07%" data-en="86.07%">86,07%</span></div><div class="model-bar"><span style="--value:86.07"></span></div></div><div class="model-row"><div class="model-row-label"><span>Random Forest</span><span data-vi="85,62%" data-en="85.62%">85,62%</span></div><div class="model-bar"><span style="--value:85.62"></span></div></div><div class="model-row"><div class="model-row-label"><span>Logistic Regression</span><span data-vi="82,80%" data-en="82.80%">82,80%</span></div><div class="model-bar"><span style="--value:82.8"></span></div></div><div class="model-row"><div class="model-row-label"><span>Decision Tree</span><span data-vi="82,31%" data-en="82.31%">82,31%</span></div><div class="model-bar"><span style="--value:82.31"></span></div></div></div></div></section><section class="article-section" id="dashboard"><h2 data-vi="Dashboard tương tác" data-en="Interactive dashboard">Dashboard tương tác</h2><p data-vi="Ba dashboard Tableau theo dõi tổng quan chiến dịch, chân dung khách hàng và hiệu quả Telemarketing. Mở dashboard để sử dụng bộ lọc và khám phá dữ liệu." data-en="Three Tableau dashboards cover campaign overview, customer profiles and telemarketing performance. Open the live dashboard to use filters and explore the data.">Ba dashboard Tableau theo dõi tổng quan chiến dịch, chân dung khách hàng và hiệu quả Telemarketing. Mở dashboard để sử dụng bộ lọc và khám phá dữ liệu.</p><figure class="dashboard-figure"><button type="button" class="zoom-image" data-zoom aria-label="Phóng to dashboard" data-label-vi="Phóng to dashboard" data-label-en="Enlarge dashboard"><img src="assets/images/bank-dashboard.webp" alt="Dashboard Bank Marketing Campaign — tổng quan chiến dịch, khách hàng và tỷ lệ chuyển đổi" data-alt-vi="Dashboard Bank Marketing Campaign — tổng quan chiến dịch, khách hàng và tỷ lệ chuyển đổi" data-alt-en="Bank Marketing Campaign dashboard — campaign overview, customers and conversion rates" loading="lazy"><span class="zoom-label"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M10 7v6m-3-3h6"/></svg><span data-vi="Phóng to" data-en="Enlarge">Phóng to</span></span></button><figcaption>Bank Marketing Campaign · Tableau Public</figcaption></figure><a href="https://public.tableau.com/app/profile/oanh.ha3535/viz/BankMarketingCampaign_17973627491050/Story1" target="_blank" rel="noopener noreferrer" class="btn"><span data-vi="Khám phá dashboard" data-en="Explore the dashboard">Khám phá dashboard</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg></a></section><a class="project-next" data-local href="customer-segmentation.html"><div><p data-vi="Khám phá dự án tiếp theo" data-en="Explore the next project">Khám phá dự án tiếp theo</p><strong data-vi="Phân tích hành vi, phân khúc khách hàng và giỏ hàng" data-en="Customer Behavior, Segmentation &amp; Market Basket Analysis">Phân tích hành vi, phân khúc khách hàng và giỏ hàng</strong></div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></article></div><section id="contact" class="contact-section"><div class="container contact-layout"><div><p class="eyebrow" data-vi="Liên hệ" data-en="Contact">Liên hệ</p><h2 data-vi="Kết nối với tôi" data-en="Let’s connect">Kết nối với tôi</h2><p data-vi="Cùng trao đổi về dữ liệu, các dự án và cơ hội làm việc." data-en="Let’s talk about data, projects and opportunities to work together.">Cùng trao đổi về dữ liệu, các dự án và cơ hội làm việc.</p></div><div class="contact-links"><a href="mailto:kieuoanh220405@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>kieuoanh220405@gmail.com</a><a href="https://public.tableau.com/app/profile/oanh.ha3535/vizzes" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18M6 6v5M3.5 8.5h5M18 13v5m-2.5-2.5h5M6 16v5m-2.5-2.5h5M18 3v5m-2.5-2.5h5"/></svg>Tableau Public<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg></a><a href="assets/documents/Ha-Thi-Kieu-Oanh-CV.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg><span data-vi="Tải CV của tôi" data-en="Download my CV">Tải CV của tôi</span></a></div></div></section></main><dialog id="image-dialog" aria-label="Ảnh dashboard" data-label-vi="Ảnh dashboard" data-label-en="Dashboard image"><button type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg><span data-vi="Đóng" data-en="Close">Đóng</span></button><img alt=""></dialog><footer class="footer"><div class="container"><p>© 2026 Hà Thị Kiều Oanh</p><p data-vi="Khoa học dữ liệu &amp; Phân tích kinh doanh" data-en="Data Science &amp; Business Analytics">Khoa học dữ liệu &amp; Phân tích kinh doanh</p><a href="#top"><span data-vi="Về đầu trang" data-en="Back to top">Về đầu trang</span></a></div></footer></body></html>
+<link rel="stylesheet" href="style.css?v=20261218-6">
+<script src="main.js?v=20261218-6" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main"><span data-vi="Đến nội dung chính" data-en="Skip to content">Đến nội dung chính</span></a>
+<div id="top"></div>
+<nav class="site-nav" aria-label="Điều hướng chính" data-label-vi="Điều hướng chính" data-label-en="Main navigation">
+  <div class="container nav-inner">
+    <ul class="navigation-links" id="navigation-links">
+      <li><a data-local href="index.html#about"><span data-vi="Giới thiệu" data-en="About">Giới thiệu</span></a></li>
+      <li><a data-local href="index.html#projects"><span data-vi="Dự án" data-en="Projects">Dự án</span></a></li>
+      <li><a data-local href="index.html#skills"><span data-vi="Kỹ năng" data-en="Skills">Kỹ năng</span></a></li>
+      <li><a data-local href="index.html#contact"><span data-vi="Liên hệ" data-en="Contact">Liên hệ</span></a></li>
+    </ul>
+    <div class="language-switch" role="group" aria-label="Ngôn ngữ / Language">
+      <button type="button" data-language="vi" aria-pressed="true" aria-label="Tiếng Việt">VI</button>
+      <button type="button" data-language="en" aria-pressed="false" aria-label="English">EN</button>
+    </div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation-links" aria-label="Mở menu" data-label-vi="Mở menu" data-label-en="Open menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+</nav>
+
+<main id="main">
+  <header class="detail-header">
+    <div class="container">
+      <a class="back-link" data-local href="index.html#projects">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
+        <span data-vi="Tất cả dự án" data-en="All projects">Tất cả dự án</span>
+      </a>
+      <p class="eyebrow" data-vi="Dự án 01 · Ngân hàng · Phân tích chiến dịch Marketing" data-en="Project 01 · Banking · Marketing Campaign Analytics">Dự án 01 · Ngân hàng · Phân tích chiến dịch Marketing</p>
+      <h1 data-vi="Phân tích và dự đoán chuyển đổi khách hàng trong chiến dịch Telemarketing ngân hàng" data-en="Bank Telemarketing: Customer Conversion Analysis &amp; Prediction">Phân tích và dự đoán chuyển đổi khách hàng trong chiến dịch Telemarketing ngân hàng</h1>
+      <div class="tags">
+        <span class="tag">Python</span>
+        <span class="tag">Tableau</span>
+        <span class="tag">Scikit-learn</span>
+        <span class="tag">Machine Learning</span>
+      </div>
+      <div class="detail-actions">
+        <a href="https://public.tableau.com/app/profile/oanh.ha3535/viz/BankMarketingCampaign_17973627491050/Story1" target="_blank" rel="noopener noreferrer" class="btn">
+          <span data-vi="Xem Tableau dashboard" data-en="View Tableau dashboard">Xem Tableau dashboard</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg>
+        </a>
+        <a href="https://colab.research.google.com/drive/1JvBtlZKumMqbccnyqUAA38-9eIHp_XXJ?authuser=1#scrollTo=jOZFpO8WZ3Ju" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          <span data-vi="Xem notebook EDA" data-en="View EDA notebook">Xem notebook EDA</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="container detail-layout">
+    <aside class="contents" aria-label="Mục lục" data-label-vi="Mục lục" data-label-en="On this page">
+      <p data-vi="Trong dự án này" data-en="On this page">Trong dự án này</p>
+      <a href="#problem"><span data-vi="01. Bối cảnh vấn đề" data-en="01. Problem statement">01. Bối cảnh vấn đề</span></a>
+      <a href="#data"><span data-vi="02. Tổng quan về dữ liệu" data-en="02. Dataset overview">02. Tổng quan về dữ liệu</span></a>
+      <a href="#methodology"><span data-vi="03. Phương pháp &amp; Công cụ" data-en="03. Methodology &amp; Tools">03. Phương pháp &amp; Công cụ</span></a>
+      <a href="#results"><span data-vi="04. Kết quả đạt được" data-en="04. Results">04. Kết quả đạt được</span></a>
+      <a class="toc-sub" href="#eda"><span data-vi="EDA khám phá dữ liệu" data-en="Exploratory Data Analysis">EDA khám phá dữ liệu</span></a>
+      <a class="toc-sub" href="#dashboard"><span data-vi="Dashboard tương tác" data-en="Interactive dashboard">Dashboard tương tác</span></a>
+      <a class="toc-sub" href="#segmentation"><span data-vi="Phân khúc khách hàng" data-en="Customer segmentation">Phân khúc khách hàng</span></a>
+      <a class="toc-sub" href="#modeling"><span data-vi="Mô hình dự đoán" data-en="Predictive modeling">Mô hình dự đoán</span></a>
+    </aside>
+
+    <article class="article-content">
+      <section class="article-section" id="problem">
+        <span class="section-kicker" data-vi="Phần 01" data-en="Section 01">Phần 01</span>
+        <h2 data-vi="Bối cảnh vấn đề" data-en="Problem statement">Bối cảnh vấn đề</h2>
+        <p data-vi="Tiền gửi có kỳ hạn là sản phẩm cốt lõi của ngân hàng bán lẻ. Tuy nhiên, các chiến dịch Telemarketing truyền thống còn nhiều hạn chế do tiếp cận đại trà, chi phí cao và tỷ lệ chuyển đổi thấp." data-en="Term deposits are a core retail banking product. Traditional telemarketing campaigns face challenges from broad targeting, high costs and low conversion rates.">Tiền gửi có kỳ hạn là sản phẩm cốt lõi của ngân hàng bán lẻ. Tuy nhiên, các chiến dịch Telemarketing truyền thống còn nhiều hạn chế do tiếp cận đại trà, chi phí cao và tỷ lệ chuyển đổi thấp.</p>
+        <blockquote class="problem-callout" data-vi="Làm thế nào để xác định và dự đoán khách hàng có khả năng đăng ký cao từ dữ liệu chiến dịch trước đó?" data-en="How can previous campaign data help identify and predict the customers most likely to subscribe?">Làm thế nào để xác định và dự đoán khách hàng có khả năng đăng ký cao từ dữ liệu chiến dịch trước đó?</blockquote>
+      </section>
+
+      <section class="article-section" id="data">
+        <span class="section-kicker" data-vi="Phần 02" data-en="Section 02">Phần 02</span>
+        <h2 data-vi="Tổng quan về dữ liệu" data-en="Dataset overview">Tổng quan về dữ liệu</h2>
+        <p data-vi="Dự án sử dụng bộ dữ liệu Bank Marketing từ UCI Machine Learning Repository, gồm 11.162 bản ghi và 17 biến, phản ánh đặc điểm nhân khẩu học, tình trạng tài chính, thông tin chiến dịch và lịch sử tương tác của khách hàng. Biến mục tiêu là khả năng đăng ký tiền gửi có kỳ hạn (Yes/No)." data-en="The project uses the Bank Marketing Dataset from the UCI Machine Learning Repository: 11,162 records and 17 variables covering demographics, financial status, campaign information and customer interaction history. The target is term deposit subscription (Yes/No).">Dự án sử dụng bộ dữ liệu Bank Marketing từ UCI Machine Learning Repository, gồm 11.162 bản ghi và 17 biến, phản ánh đặc điểm nhân khẩu học, tình trạng tài chính, thông tin chiến dịch và lịch sử tương tác của khách hàng. Biến mục tiêu là khả năng đăng ký tiền gửi có kỳ hạn (Yes/No).</p>
+        <div class="stats-grid">
+          <div class="stat"><strong data-vi="11.162" data-en="11,162">11.162</strong><span data-vi="Bản ghi khách hàng" data-en="Customer records">Bản ghi khách hàng</span></div>
+          <div class="stat"><strong>17</strong><span data-vi="Biến dữ liệu" data-en="Variables">Biến dữ liệu</span></div>
+          <div class="stat"><strong>Yes / No</strong><span data-vi="Biến mục tiêu" data-en="Target variable">Biến mục tiêu</span></div>
+        </div>
+        <p class="source-line" data-vi="Nguồn: UCI Machine Learning Repository · Bank Marketing Dataset" data-en="Source: UCI Machine Learning Repository · Bank Marketing Dataset">Nguồn: UCI Machine Learning Repository · Bank Marketing Dataset</p>
+      </section>
+
+      <section class="article-section" id="methodology">
+        <span class="section-kicker" data-vi="Phần 03" data-en="Section 03">Phần 03</span>
+        <h2 data-vi="Phương pháp &amp; Công cụ" data-en="Methodology &amp; Tools">Phương pháp &amp; Công cụ</h2>
+        <div class="method-grid">
+          <article class="method">
+            <span class="method-index">01</span>
+            <h3 data-vi="Phân tích khám phá dữ liệu" data-en="Exploratory Data Analysis">Phân tích khám phá dữ liệu</h3>
+            <p data-vi="Sử dụng thống kê mô tả, phân tích đơn biến và phân tích hai biến để khám phá đặc điểm dữ liệu, xác định mối quan hệ giữa đặc điểm khách hàng, yếu tố chiến dịch và khả năng đăng ký tiền gửi." data-en="Use descriptive statistics, univariate and bivariate analysis to explore the data and identify relationships between customer characteristics, campaign factors and deposit subscriptions.">Sử dụng thống kê mô tả, phân tích đơn biến và phân tích hai biến để khám phá đặc điểm dữ liệu, xác định mối quan hệ giữa đặc điểm khách hàng, yếu tố chiến dịch và khả năng đăng ký tiền gửi.</p>
+            <p class="tool-line">Python · Descriptive Statistics · Univariate &amp; Bivariate Analysis</p>
+          </article>
+          <article class="method">
+            <span class="method-index">02</span>
+            <h3 data-vi="Phân tích CRM &amp; Trực quan hóa" data-en="CRM Analytics &amp; Visualization">Phân tích CRM &amp; Trực quan hóa</h3>
+            <p data-vi="Xây dựng hệ thống 3 dashboard tương tác nhằm theo dõi KPI, phân tích chân dung khách hàng và đánh giá hiệu quả chiến dịch Telemarketing." data-en="Build three interactive dashboards to track KPIs, analyze customer profiles and evaluate telemarketing campaign performance.">Xây dựng hệ thống 3 dashboard tương tác nhằm theo dõi KPI, phân tích chân dung khách hàng và đánh giá hiệu quả chiến dịch Telemarketing.</p>
+            <p class="tool-line">Tableau · KPI Analysis · CRM Analytics</p>
+          </article>
+          <article class="method">
+            <span class="method-index">03</span>
+            <h3 data-vi="Phân khúc khách hàng" data-en="Customer Segmentation">Phân khúc khách hàng</h3>
+            <p data-vi="Sử dụng Elbow Method để lựa chọn số cụm tối ưu, áp dụng K-Prototypes để phân khúc khách hàng dựa trên đặc điểm nhân khẩu học, tình trạng tài chính và lịch sử tương tác." data-en="Use the Elbow Method to select the optimal number of clusters and apply K-Prototypes to segment customers by demographics, financial status and interaction history.">Sử dụng Elbow Method để lựa chọn số cụm tối ưu, áp dụng K-Prototypes để phân khúc khách hàng dựa trên đặc điểm nhân khẩu học, tình trạng tài chính và lịch sử tương tác.</p>
+            <p class="tool-line">Python · K-Prototypes · Elbow Method · PCA</p>
+          </article>
+          <article class="method">
+            <span class="method-index">04</span>
+            <h3 data-vi="Mô hình dự đoán" data-en="Predictive Modeling">Mô hình dự đoán</h3>
+            <p data-vi="Xây dựng và so sánh 4 mô hình phân loại: Logistic Regression, Decision Tree, Random Forest và Gradient Boosting. Áp dụng GridSearchCV để tối ưu siêu tham số và Cross-validation để đánh giá tính ổn định của mô hình." data-en="Build and compare four classifiers: Logistic Regression, Decision Tree, Random Forest and Gradient Boosting. Apply GridSearchCV for hyperparameter tuning and cross-validation to assess model stability.">Xây dựng và so sánh 4 mô hình phân loại: Logistic Regression, Decision Tree, Random Forest và Gradient Boosting. Áp dụng GridSearchCV để tối ưu siêu tham số và Cross-validation để đánh giá tính ổn định của mô hình.</p>
+            <p class="tool-line">Python · Scikit-learn · Classification · Hyperparameter Tuning</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="article-section" id="results">
+        <span class="section-kicker" data-vi="Phần 04" data-en="Section 04">Phần 04</span>
+        <h2 data-vi="Kết quả đạt được" data-en="Results">Kết quả đạt được</h2>
+
+        <div class="result-block is-first" id="eda">
+          <h3 data-vi="EDA khám phá dữ liệu" data-en="Exploratory Data Analysis (EDA)">EDA khám phá dữ liệu</h3>
+          <div class="eda-card">
+            <p data-vi="Toàn bộ quy trình làm sạch dữ liệu, thống kê mô tả, trực quan hóa đơn biến/hai biến và kiểm định giả thuyết được thực hiện trên Google Colab." data-en="The complete data cleaning, descriptive statistics, univariate/bivariate visualization, and hypothesis testing workflow is documented in Google Colab.">Toàn bộ quy trình làm sạch dữ liệu, thống kê mô tả, trực quan hóa đơn biến/hai biến và kiểm định giả thuyết được thực hiện trên Google Colab.</p>
+            <a href="https://colab.research.google.com/drive/1JvBtlZKumMqbccnyqUAA38-9eIHp_XXJ?authuser=1#scrollTo=jOZFpO8WZ3Ju" target="_blank" rel="noopener noreferrer" class="btn">
+              <span data-vi="Mở Google Colab" data-en="Open Google Colab">Mở Google Colab</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="result-block" id="dashboard">
+          <h3 data-vi="Dashboard tương tác" data-en="Interactive dashboard">Dashboard tương tác</h3>
+          <p data-vi="Ba dashboard Tableau theo dõi tổng quan chiến dịch, chân dung khách hàng và hiệu quả Telemarketing, rút ra 5 insight cốt lõi dưới đây:" data-en="Three Tableau dashboards cover campaign overview, customer profiles, and telemarketing performance, highlighting five key insights below:">Ba dashboard Tableau theo dõi tổng quan chiến dịch, chân dung khách hàng và hiệu quả Telemarketing, rút ra 5 insight cốt lõi dưới đây:</p>
+          <figure class="dashboard-figure">
+            <button type="button" class="zoom-image" data-zoom aria-label="Phóng to dashboard" data-label-vi="Phóng to dashboard" data-label-en="Enlarge dashboard">
+              <img src="assets/images/bank-dashboard.webp" alt="Dashboard Bank Marketing Campaign — tổng quan chiến dịch, khách hàng và tỷ lệ chuyển đổi" data-alt-vi="Dashboard Bank Marketing Campaign — tổng quan chiến dịch, khách hàng và tỷ lệ chuyển đổi" data-alt-en="Bank Marketing Campaign dashboard — campaign overview, customers and conversion rates" loading="lazy">
+              <span class="zoom-label"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M10 7v6m-3-3h6"/></svg><span data-vi="Phóng to" data-en="Enlarge">Phóng to</span></span>
+            </button>
+            <figcaption>Bank Marketing Campaign · Tableau Public</figcaption>
+          </figure>
+          <p><a href="https://public.tableau.com/app/profile/oanh.ha3535/viz/BankMarketingCampaign_17973627491050/Story1" target="_blank" rel="noopener noreferrer" class="btn"><span data-vi="Khám phá dashboard trên Tableau" data-en="Explore on Tableau Public">Khám phá dashboard trên Tableau</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg></a></p>
+          <ol class="insights">
+            <li data-vi="Lịch sử tương tác và thời lượng cuộc gọi có mối liên hệ nổi bật với khả năng chuyển đổi. Khách hàng từng có kết quả chiến dịch thành công đạt tỷ lệ đăng ký khoảng 91,3%." data-en="Interaction history and call duration have a strong relationship with conversion. Customers with a successful previous campaign outcome have a subscription rate of approximately 91.3%.">Lịch sử tương tác và thời lượng cuộc gọi có mối liên hệ nổi bật với khả năng chuyển đổi. Khách hàng từng có kết quả chiến dịch thành công đạt tỷ lệ đăng ký khoảng 91,3%.</li>
+            <li data-vi="Hiệu quả chuyển đổi không tăng tuyến tính theo số lần liên hệ. Tỷ lệ đăng ký cao nhất ở mức 1–2 lần gọi, trong khi khoảng thời gian tái tiếp cận 30–90 ngày ghi nhận hiệu quả tốt nhất." data-en="Conversion does not increase linearly with contact frequency. Subscription rates are highest with 1–2 calls, while follow-up intervals of 30–90 days show the best results.">Hiệu quả chuyển đổi không tăng tuyến tính theo số lần liên hệ. Tỷ lệ đăng ký cao nhất ở mức 1–2 lần gọi, trong khi khoảng thời gian tái tiếp cận 30–90 ngày ghi nhận hiệu quả tốt nhất.</li>
+            <li data-vi="Nhóm 26–45 tuổi chiếm phần lớn khách hàng được tiếp cận nhưng không phải nhóm có tỷ lệ chuyển đổi cao nhất. Sinh viên, người nghỉ hưu và khách hàng có tài chính ổn định cho thấy tiềm năng chuyển đổi cao hơn." data-en="Customers aged 26–45 make up most of the outreach but do not have the highest conversion rate. Students, retirees and financially stable customers show greater conversion potential.">Nhóm 26–45 tuổi chiếm phần lớn khách hàng được tiếp cận nhưng không phải nhóm có tỷ lệ chuyển đổi cao nhất. Sinh viên, người nghỉ hưu và khách hàng có tài chính ổn định cho thấy tiềm năng chuyển đổi cao hơn.</li>
+            <li data-vi="Tháng 5 ghi nhận quy mô tiếp cận lớn nhất nhưng tỷ lệ chuyển đổi tương đối thấp, cho thấy việc mở rộng phạm vi tiếp cận không đồng nghĩa với nâng cao hiệu suất marketing." data-en="May has the largest outreach volume but a relatively low conversion rate, showing that broader reach does not necessarily improve marketing performance.">Tháng 5 ghi nhận quy mô tiếp cận lớn nhất nhưng tỷ lệ chuyển đổi tương đối thấp, cho thấy việc mở rộng phạm vi tiếp cận không đồng nghĩa với nâng cao hiệu suất marketing.</li>
+            <li data-vi="Hiệu quả marketing không chỉ phụ thuộc vào quy mô tiếp cận mà còn nằm ở khả năng lựa chọn đúng khách hàng, đúng thời điểm và tối ưu chất lượng tương tác." data-en="Marketing performance depends on choosing the right customers, timing outreach well and improving interaction quality, alongside campaign reach.">Hiệu quả marketing không chỉ phụ thuộc vào quy mô tiếp cận mà còn nằm ở khả năng lựa chọn đúng khách hàng, đúng thời điểm và tối ưu chất lượng tương tác.</li>
+          </ol>
+        </div>
+
+        <div class="result-block" id="segmentation">
+          <h3 data-vi="Phân khúc khách hàng" data-en="Customer segmentation">Phân khúc khách hàng</h3>
+          <p data-vi="K-Prototypes xác định 5 phân khúc khách hàng. Cụm 2 có tỷ lệ chuyển đổi cao nhất (65,9%), là nhóm nên ưu tiên trong chiến lược tiếp cận." data-en="K-Prototypes identifies five customer segments. Cluster 2 has the highest conversion rate (65.9%) and should be prioritized for outreach.">K-Prototypes xác định 5 phân khúc khách hàng. Cụm 2 có tỷ lệ chuyển đổi cao nhất (65,9%), là nhóm nên ưu tiên trong chiến lược tiếp cận.</p>
+          <div class="chart-panel">
+            <div class="seg-split">
+              <div>
+                <h4 data-vi="Biểu đồ tỷ lệ chuyển đổi theo phân khúc" data-en="Conversion rate by cluster">Biểu đồ tỷ lệ chuyển đổi theo phân khúc</h4>
+                <p class="chart-subtitle" data-vi="Tỷ lệ khách hàng đăng ký tiền gửi có kỳ hạn (deposit = yes)" data-en="Share of customers subscribing to a term deposit (deposit = yes)">Tỷ lệ khách hàng đăng ký tiền gửi có kỳ hạn (deposit = yes)</p>
+                <div class="cluster-plot">
+                  <div class="cluster-axis" aria-hidden="true"><span>80%</span><span>60%</span><span>40%</span><span>20%</span><span>0%</span></div>
+                  <div class="cluster-chart" role="img" aria-label="Cụm 0: 49,2%; Cụm 1: 32,1%; Cụm 2: 65,9%; Cụm 3: 31,5%; Cụm 4: 46,8%" data-label-vi="Cụm 0: 49,2%; Cụm 1: 32,1%; Cụm 2: 65,9%; Cụm 3: 31,5%; Cụm 4: 46,8%" data-label-en="Cluster 0: 49.2%; Cluster 1: 32.1%; Cluster 2: 65.9%; Cluster 3: 31.5%; Cluster 4: 46.8%">
+                    <div class="cluster-column"><div class="cluster-bar" style="--value:61.5"><span class="cluster-value" data-vi="49,2%" data-en="49.2%">49,2%</span></div></div>
+                    <div class="cluster-column"><div class="cluster-bar" style="--value:40.125"><span class="cluster-value" data-vi="32,1%" data-en="32.1%">32,1%</span></div></div>
+                    <div class="cluster-column"><div class="cluster-bar best" style="--value:82.375"><span class="cluster-value" data-vi="65,9%" data-en="65.9%">65,9%</span></div></div>
+                    <div class="cluster-column"><div class="cluster-bar" style="--value:39.375"><span class="cluster-value" data-vi="31,5%" data-en="31.5%">31,5%</span></div></div>
+                    <div class="cluster-column"><div class="cluster-bar" style="--value:58.5"><span class="cluster-value" data-vi="46,8%" data-en="46.8%">46,8%</span></div></div>
+                  </div>
+                  <div class="cluster-labels"><span data-vi="Cụm 0" data-en="Cluster 0">Cụm 0</span><span data-vi="Cụm 1" data-en="Cluster 1">Cụm 1</span><span data-vi="Cụm 2" data-en="Cluster 2">Cụm 2</span><span data-vi="Cụm 3" data-en="Cluster 3">Cụm 3</span><span data-vi="Cụm 4" data-en="Cluster 4">Cụm 4</span></div>
+                </div>
+              </div>
+
+              <div class="seg-right">
+                <div class="sort-indicator">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-5-5 5 5 5-5"/></svg>
+                  <span data-vi="Sắp xếp giảm dần theo tỷ lệ chuyển đổi" data-en="Sorted descending by conversion rate">Sắp xếp giảm dần theo tỷ lệ chuyển đổi</span>
+                </div>
+                <div class="cluster-key">
+                  <p><strong data-vi="Cụm 2" data-en="Cluster 2">Cụm 2</strong><span data-vi="Khách hàng đã có lịch sử tương tác; tiềm năng rất cao." data-en="Customers with previous interaction history; very high potential.">Khách hàng đã có lịch sử tương tác; tiềm năng rất cao.</span><span class="cluster-pct" data-vi="65,9%" data-en="65.9%">65,9%</span></p>
+                  <p><strong data-vi="Cụm 0" data-en="Cluster 0">Cụm 0</strong><span data-vi="Khách hàng lớn tuổi, nghỉ hưu, tài chính ổn định; tiềm năng khá." data-en="Older, retired and financially stable customers; good potential.">Khách hàng lớn tuổi, nghỉ hưu, tài chính ổn định; tiềm năng khá.</span><span class="cluster-pct" data-vi="49,2%" data-en="49.2%">49,2%</span></p>
+                  <p><strong data-vi="Cụm 4" data-en="Cluster 4">Cụm 4</strong><span data-vi="Khách hàng trẻ, độc thân; tiềm năng trung bình khá." data-en="Young, single customers; moderately good potential.">Khách hàng trẻ, độc thân; tiềm năng trung bình khá.</span><span class="cluster-pct" data-vi="46,8%" data-en="46.8%">46,8%</span></p>
+                  <p><strong data-vi="Cụm 1" data-en="Cluster 1">Cụm 1</strong><span data-vi="Khách hàng bị liên hệ nhiều nhưng hiệu quả thấp." data-en="Frequently contacted customers with low conversion.">Khách hàng bị liên hệ nhiều nhưng hiệu quả thấp.</span><span class="cluster-pct" data-vi="32,1%" data-en="32.1%">32,1%</span></p>
+                  <p><strong data-vi="Cụm 3" data-en="Cluster 3">Cụm 3</strong><span data-vi="Khách hàng có tài chính yếu hơn; tiềm năng thấp." data-en="Customers with weaker financial profiles; low potential.">Khách hàng có tài chính yếu hơn; tiềm năng thấp.</span><span class="cluster-pct" data-vi="31,5%" data-en="31.5%">31,5%</span></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="result-block" id="modeling">
+          <h3 data-vi="Mô hình dự đoán" data-en="Predictive modeling">Mô hình dự đoán</h3>
+          <div class="chart-panel">
+            <div class="model-split">
+              <div>
+                <h4 data-vi="Mô hình có kết quả tốt nhất" data-en="Best-performing model">Mô hình có kết quả tốt nhất</h4>
+                <p class="model-name">Gradient Boosting</p>
+                <div class="model-metrics">
+                  <div><strong data-vi="86,07%" data-en="86.07%">86,07%</strong><span>Accuracy</span></div>
+                  <div><strong data-vi="83,74%" data-en="83.74%">83,74%</strong><span>Precision</span></div>
+                  <div><strong data-vi="87,62%" data-en="87.62%">87,62%</strong><span>Recall</span></div>
+                  <div><strong data-vi="85,64%" data-en="85.64%">85,64%</strong><span>F1-score</span></div>
+                  <div><strong data-vi="92,77%" data-en="92.77%">92,77%</strong><span>ROC-AUC</span></div>
+                </div>
+              </div>
+
+              <div class="model-col-right">
+                <h4 data-vi="Video demo hệ thống dự đoán" data-en="Prediction System Demo Video">Video demo hệ thống dự đoán</h4>
+                <div class="video-frame">
+                  <video controls preload="metadata" playsinline>
+                    <source src="assets/images/bank-marketing-demo.mp4" type="video/mp4">
+                    <span data-vi="Trình duyệt của bạn không hỗ trợ phát video trực tiếp." data-en="Your browser does not support inline video playback.">Trình duyệt của bạn không hỗ trợ phát video trực tiếp.</span>
+                  </video>
+                </div>
+                <p class="model-video-caption" data-vi="Minh họa giao diện nhập thông tin khách hàng và dự đoán xác suất đăng ký tiền gửi có kỳ hạn theo mô hình Gradient Boosting." data-en="Walkthrough of the prediction app interface estimating term deposit subscription probability using the Gradient Boosting model.">Minh họa giao diện nhập thông tin khách hàng và dự đoán xác suất đăng ký tiền gửi có kỳ hạn theo mô hình Gradient Boosting.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <a class="project-next" data-local href="customer-segmentation.html">
+        <div>
+          <p data-vi="Khám phá dự án tiếp theo" data-en="Explore the next project">Khám phá dự án tiếp theo</p>
+          <strong data-vi="Phân tích hành vi, phân khúc khách hàng và giỏ hàng" data-en="Customer Behavior, Segmentation &amp; Market Basket Analysis">Phân tích hành vi, phân khúc khách hàng và giỏ hàng</strong>
+        </div>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+      </a>
+    </article>
+  </div>
+
+  <section id="contact" class="contact-section">
+    <div class="container contact-layout">
+      <div>
+        <p class="eyebrow" data-vi="Liên hệ" data-en="Contact">Liên hệ</p>
+        <h2 data-vi="Kết nối với tôi" data-en="Let’s connect">Kết nối với tôi</h2>
+        <p data-vi="Cùng trao đổi về dữ liệu, các dự án và cơ hội làm việc." data-en="Let’s talk about data, projects and opportunities to work together.">Cùng trao đổi về dữ liệu, các dự án và cơ hội làm việc.</p>
+      </div>
+      <div class="contact-links">
+        <a href="tel:0962717945"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>0962717945</a>
+        <a href="mailto:kieuoanh220405@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>kieuoanh220405@gmail.com</a>
+        <a href="https://public.tableau.com/app/profile/oanh.ha3535/vizzes" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18M6 6v5M3.5 8.5h5M18 13v5m-2.5-2.5h5M6 16v5m-2.5-2.5h5M18 3v5m-2.5-2.5h5"/></svg>Tableau Public<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg></a>
+        <a href="assets/documents/Ha-Thi-Kieu-Oanh-CV.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg><span data-vi="Tải CV của tôi" data-en="Download my CV">Tải CV của tôi</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog id="image-dialog" aria-label="Ảnh dashboard" data-label-vi="Ảnh dashboard" data-label-en="Dashboard image">
+  <button type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg><span data-vi="Đóng" data-en="Close">Đóng</span></button>
+  <img alt="">
+</dialog>
+
+<footer class="footer">
+  <div class="container">
+    <p>© 2026 Hà Thị Kiều Oanh</p>
+    <p data-vi="Khoa học dữ liệu &amp; Phân tích kinh doanh" data-en="Data Science &amp; Business Analytics">Khoa học dữ liệu &amp; Phân tích kinh doanh</p>
+    <a href="#top"><span data-vi="Về đầu trang" data-en="Back to top">Về đầu trang</span></a>
+  </div>
+</footer>
+</body>
+</html>
