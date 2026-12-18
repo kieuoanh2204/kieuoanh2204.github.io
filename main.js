@@ -19,7 +19,7 @@
       link.href = url.pathname + url.search + url.hash;
     });
     if (toggle) toggle.setAttribute('aria-label', menuLabel(toggle.getAttribute('aria-expanded') === 'true'));
-    if (typeof renderModelPanel === 'function') renderModelPanel();
+    renderModelPanel();
   }
   document.querySelectorAll('[data-language]').forEach(button => button.addEventListener('click', () => {
     language = button.dataset.language;
@@ -37,7 +37,6 @@
     toggle?.setAttribute('aria-label', menuLabel(false));
     navigation?.classList.remove('is-open');
   }
-  translate();
   toggle?.addEventListener('click', () => {
     const open = toggle.getAttribute('aria-expanded') !== 'true';
     toggle.setAttribute('aria-expanded', String(open));
@@ -70,7 +69,7 @@
   dialog?.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
   dialog?.addEventListener('close', () => imageTrigger?.focus());
   document.querySelectorAll('.demo-preview').forEach(details => details.addEventListener('toggle', () => {
-    const frame = details.querySelector('iframe'); if (details.open && !frame.getAttribute('src')) frame.src = frame.dataset.src;
+    const frame = details.querySelector('iframe'); if (details.open && frame && !frame.getAttribute('src')) frame.src = frame.dataset.src;
   }));
   const modelPanel = document.querySelector('[data-model-panel]');
   let activeMetric = 'accuracy';
@@ -165,5 +164,5 @@
       renderModelPanel();
     });
   });
-  renderModelPanel();
+  translate();
 })();
