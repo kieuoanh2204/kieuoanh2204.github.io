@@ -1,26 +1,64 @@
-# Portfolio Hà Thị Kiều Oanh
+# Portfolio – Hà Thị Kiều Oanh
 
-Website tĩnh song ngữ Việt/Anh, với bố cục tham khảo [issydbi.github.io](https://issydbi.github.io/). CSS được viết riêng.
+Website portfolio cá nhân tĩnh (HTML/CSS/JS thuần), hỗ trợ song ngữ **Tiếng Việt / Tiếng Anh (VI/EN)**, giới thiệu các dự án học tập và thực hành trong lĩnh vực **Data Analytics · Business Intelligence · Data Science**.
 
-- `index.html`: giới thiệu, hai dự án nổi bật, kỹ năng và liên hệ.
-- `bank-marketing.html`: phân tích chiến dịch Telemarketing ngân hàng.
-- `customer-segmentation.html`: phân tích hành vi, phân khúc khách hàng và giỏ hàng.
-- `assets/`: ảnh chân dung, ảnh dashboard, CV PDF và favicon.
+- **Liên kết trực tiếp:** https://kieuoanh2204.github.io/
 
-Nội dung được đối chiếu ngày 16/12/2026 với các thẻ **Portfolio**, **Dự án 1**, **Dự án 2** trong tài liệu Google Docs do chủ portfolio cung cấp, chỉ qua các thao tác đọc của Google Workspace MCP. Số liệu biểu đồ phân khúc và mô hình được đối chiếu với hai ảnh minh họa trong tài liệu. Email liên hệ khớp CV đã cung cấp.
+---
 
-## Xem cục bộ
+## Các dự án nổi bật
 
-Không cần cài thư viện hay chạy build:
+| STT | Dự án | Lĩnh vực | Công nghệ chính | Trang chi tiết |
+| :-: | --- | --- | --- | --- |
+| 01 | Phân tích và dự đoán chuyển đổi khách hàng trong chiến dịch Telemarketing ngân hàng | Ngân hàng · Marketing Analytics | Python, Tableau, Scikit-learn, Machine Learning | [`bank-marketing.html`](bank-marketing.html) |
+| 02 | Phân tích hành vi, phân khúc khách hàng và giỏ hàng | Bán lẻ · CRM & Market Basket | Python, Tableau, RFM & K-Means, Apriori | [`customer-segmentation.html`](customer-segmentation.html) |
+| 03 | Xây dựng hệ thống ELT Pipeline và Data Warehouse phục vụ phân tích bán hàng đa kênh | Thương mại điện tử · ELT & DWH | Python, SQL, Snowflake, Matillion, n8n, Tableau | [`mdu-fashion.html`](mdu-fashion.html) |
+| 04 | Xây dựng Data Warehouse & Phân tích hiệu suất giao hàng | Giao nhận & Chuỗi cung ứng · DWH & BI | Pentaho PDI, Snowflake, SQL, Power BI | [`delivery-warehouse.html`](delivery-warehouse.html) |
+
+---
+
+## Cấu trúc thư mục
+
+```text
+.
+├── index.html                    # Trang tổng quan (Giới thiệu, Dự án 2×2, Kỹ năng, Liên hệ)
+├── bank-marketing.html           # Chi tiết Dự án 01
+├── customer-segmentation.html    # Chi tiết Dự án 02
+├── mdu-fashion.html              # Chi tiết Dự án 03
+├── delivery-warehouse.html       # Chi tiết Dự án 04
+├── google-play.html              # Trang lưu trữ cũ (không hiển thị trên trang chủ)
+├── style.css                     # Toàn bộ stylesheet (layout, responsive, components)
+├── main.js                       # Chuyển đổi VI/EN, menu mobile, scrollspy mục lục, phóng to ảnh
+├── README.md
+└── assets/
+    ├── favicon.svg               # Biểu tượng tab trình duyệt
+    ├── documents/
+    │   └── Ha-Thi-Kieu-Oanh-CV.pdf
+    └── images/                   # Ảnh chân dung, dashboard, sơ đồ kiến trúc, ERD và video demo
+```
+
+---
+
+## Tính năng chính
+
+- **Song ngữ VI/EN:** chuyển đổi trực tiếp qua nút `VI / EN` trên thanh điều hướng, lưu trạng thái vào `localStorage` và giữ đồng bộ qua tham số URL (`?lang=vi` hoặc `?lang=en`).
+- **Trang chi tiết chuẩn hóa:** hiển thị thông tin dự án (Loại dự án, Vai trò, Thời gian thực hiện), mục lục cố định bên trái tự động đánh dấu phần đang đọc (scrollspy), hộp thoại phóng to sơ đồ/dashboard và trình phát video demo nội tuyến.
+- **Thiết kế đáp ứng (Responsive):** tự động điều chỉnh bố cục cho desktop, tablet và thiết bị di động.
+
+---
+
+## Xem trước cục bộ
+
+Không cần cài đặt thư viện hay bước build. Chạy một HTTP server tĩnh ngay trong thư mục gốc:
 
 ```sh
 python3 -m http.server 4173 --bind 127.0.0.1
 ```
 
-Mở http://127.0.0.1:4173/. Chọn VI/EN để đổi ngôn ngữ; lựa chọn được lưu trên trình duyệt và giữ khi chuyển trang. Có thể mở trực tiếp `?lang=vi` hoặc `?lang=en`.
+Mở trình duyệt tại `http://127.0.0.1:4173/` (hoặc `http://127.0.0.1:4173/?lang=en` cho bản tiếng Anh).
 
-## Đưa lên GitHub Pages
+---
 
-Đưa các file HTML, `style.css`, `main.js` và thư mục `assets/` vào thư mục gốc của nguồn GitHub Pages. Không có bước build. Dashboard Tableau và website demo là các dịch vụ bên ngoài; trang dự án có nút mở trực tiếp cùng ảnh xem trước hoặc nội dung nhúng.
+## Triển khai lên GitHub Pages
 
-`mdu-fashion.html` và `google-play.html` là các trang cũ được giữ lại, không nằm trong hai dự án nổi bật hiện tại.
+Đẩy toàn bộ mã nguồn HTML, `style.css`, `main.js` và thư mục `assets/` lên nhánh nguồn của GitHub Pages. Trang web chạy hoàn toàn tĩnh và không yêu cầu build step.
